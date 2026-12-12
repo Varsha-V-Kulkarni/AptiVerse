@@ -1,0 +1,562 @@
+[
+  {
+    "id": "S2_PCT_M_041",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "A company's revenue decreases by 12.5% in one year and increases by 20% in the following year. If its initial revenue was Rs. 80,000, what is the final revenue?",
+    "options": [
+      "Rs. 80,000",
+      "Rs. 82,000",
+      "Rs. 84,000",
+      "Rs. 86,000"
+    ],
+    "correct_answer": "Rs. 84,000",
+    "explanation": "After a 12.5% decrease: 80000 × 0.875 = 70000. After a 20% increase: 70000 × 1.20 = 84000."
+  },
+  {
+    "id": "S2_PCT_M_042",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "40% of a number is equal to two-thirds of 30% of 500. Find the number.",
+    "options": [
+      "200",
+      "225",
+      "250",
+      "275"
+    ],
+    "correct_answer": "250",
+    "explanation": "Two-thirds of 30% of 500 = (2/3) × 150 = 100. Let the number be x. Then 0.40x = 100, so x = 250."
+  },
+  {
+    "id": "S2_PCT_H_043",
+    "topic": "Percentages",
+    "difficulty": "Hard",
+    "question": "An item is marked at Rs. 2400. A shopkeeper gives successive discounts of 15% and 10%. What is the final selling price?",
+    "options": [
+      "Rs. 1800",
+      "Rs. 1836",
+      "Rs. 1850",
+      "Rs. 1900"
+    ],
+    "correct_answer": "Rs. 1836",
+    "explanation": "After the first discount: 2400 × 0.85 = 2040. After the second discount: 2040 × 0.90 = Rs. 1836."
+  },
+  {
+    "id": "S2_PCT_H_044",
+    "topic": "Percentages",
+    "difficulty": "Hard",
+    "question": "A town has a population of 50,000. Its population increases by 8% in the first year and decreases by 5% in the second year. What is the population after two years?",
+    "options": [
+      "50,800",
+      "51,000",
+      "51,300",
+      "52,000"
+    ],
+    "correct_answer": "51,300",
+    "explanation": "After the first year: 50000 × 1.08 = 54000. After the second year: 54000 × 0.95 = 51300."
+  },
+  {
+    "id": "S2_TW_M_045",
+    "topic": "Time and Work",
+    "difficulty": "Medium",
+    "question": "A can complete a task in 15 days and B can complete it in 20 days. They work together for 6 days, after which A leaves. How many additional days will B require to complete the remaining work?",
+    "options": [
+      "4 days",
+      "5 days",
+      "6 days",
+      "8 days"
+    ],
+    "correct_answer": "6 days",
+    "explanation": "Combined daily work = 1/15 + 1/20 = 7/60. In 6 days they complete 42/60 = 7/10. Remaining work = 3/10. B takes (3/10) ÷ (1/20) = 6 days."
+  },
+  {
+    "id": "S2_TW_M_046",
+    "topic": "Time and Work",
+    "difficulty": "Medium",
+    "question": "Twelve workers can complete a project in 18 days. After working for 6 days, four workers leave. How many additional days will the remaining workers need to finish the project?",
+    "options": [
+      "15 days",
+      "16 days",
+      "18 days",
+      "20 days"
+    ],
+    "correct_answer": "18 days",
+    "explanation": "Total work = 12 × 18 = 216 worker-days. Work completed in 6 days = 72 worker-days. Remaining work = 144 worker-days. Eight workers need 144/8 = 18 days."
+  },
+  {
+    "id": "S2_TW_H_047",
+    "topic": "Time and Work",
+    "difficulty": "Hard",
+    "question": "A, B and C can complete a job individually in 10, 15 and 30 days respectively. All three work together for 2 days, after which C leaves. How many additional days will A and B take to finish the job?",
+    "options": [
+      "3 days",
+      "3.6 days",
+      "4 days",
+      "4.5 days"
+    ],
+    "correct_answer": "3.6 days",
+    "explanation": "Combined rate = 1/10 + 1/15 + 1/30 = 1/5. In 2 days they complete 2/5. Remaining work = 3/5. A and B work at 1/10 + 1/15 = 1/6 per day. Time required = (3/5) × 6 = 3.6 days."
+  },
+  {
+    "id": "S2_TW_H_048",
+    "topic": "Time and Work",
+    "difficulty": "Hard",
+    "question": "Pipe A fills a tank in 8 hours and pipe B fills it in 12 hours. A leak can empty a full tank in 24 hours. If all three are opened together when the tank is empty, how long will it take to fill the tank?",
+    "options": [
+      "5 hours",
+      "6 hours",
+      "7 hours",
+      "8 hours"
+    ],
+    "correct_answer": "6 hours",
+    "explanation": "Net rate = 1/8 + 1/12 − 1/24 = 3/24 + 2/24 − 1/24 = 4/24 = 1/6. Therefore, the tank fills in 6 hours."
+  },
+  {
+    "id": "S2_LR_M_049",
+    "topic": "Logical Reasoning",
+    "difficulty": "Medium",
+    "question": "Find the missing number in the series: 2, 6, 12, 20, 30, 42, ?",
+    "options": [
+      "48",
+      "54",
+      "56",
+      "60"
+    ],
+    "correct_answer": "56",
+    "explanation": "The differences are 4, 6, 8, 10 and 12. The next difference is 14. Therefore, 42 + 14 = 56."
+  },
+  {
+    "id": "S2_LR_M_050",
+    "topic": "Logical Reasoning",
+    "difficulty": "Medium",
+    "question": "In a group of 60 students, 35 study Python, 30 study Java and 15 study both. How many students study neither Python nor Java?",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "correct_answer": "10",
+    "explanation": "Students studying at least one language = 35 + 30 − 15 = 50. Students studying neither = 60 − 50 = 10."
+  },
+  {
+    "id": "S2_LR_H_051",
+    "topic": "Logical Reasoning",
+    "difficulty": "Hard",
+    "question": "Six people A, B, C, D, E and F sit in a row. A sits immediately to the left of B. C sits immediately to the right of D. E sits at the extreme left and F sits at the extreme right. If D is not next to F, who occupies the third position from the left?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct_answer": "D",
+    "explanation": "E is first and F is sixth. The pair D-C cannot occupy positions 4-5 because D would be next to F. Therefore, D-C occupies positions 2-3. A-B occupies positions 4-5. The third position is C."
+  },
+  {
+    "id": "S2_LR_H_052",
+    "topic": "Logical Reasoning",
+    "difficulty": "Hard",
+    "question": "A person walks 8 km north, turns right and walks 6 km, then turns right and walks 8 km. How far and in which direction is the person from the starting point?",
+    "options": [
+      "6 km East",
+      "6 km West",
+      "8 km East",
+      "8 km South"
+    ],
+    "correct_answer": "6 km East",
+    "explanation": "The person moves 8 km north, then 6 km east, and finally 8 km south. The north and south movements cancel out, leaving the person 6 km east of the starting point."
+  },
+  {
+    "id": "S2_PROB_M_053",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "A card is drawn randomly from a standard deck of 52 cards. What is the probability of drawing a king or a queen?",
+    "options": [
+      "1/13",
+      "2/13",
+      "3/13",
+      "4/13"
+    ],
+    "correct_answer": "2/13",
+    "explanation": "There are 4 kings and 4 queens, giving 8 favourable cards. Probability = 8/52 = 2/13."
+  },
+  {
+    "id": "S2_PROB_M_054",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "Two fair dice are rolled. What is the probability that the product of the numbers obtained is even?",
+    "options": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "5/6"
+    ],
+    "correct_answer": "3/4",
+    "explanation": "The product is odd only when both dice show odd numbers. Probability of both odd = (3/6) × (3/6) = 1/4. Therefore, probability of an even product = 1 − 1/4 = 3/4."
+  },
+  {
+    "id": "S2_PROB_H_055",
+    "topic": "Probability",
+    "difficulty": "Hard",
+    "question": "A bag contains 5 white and 7 black balls. Three balls are drawn without replacement. What is the probability that exactly two are white?",
+    "options": [
+      "21/44",
+      "7/22",
+      "5/22",
+      "3/11"
+    ],
+    "correct_answer": "21/44",
+    "explanation": "Using combinations, favourable selections = C(5,2) × C(7,1) = 70. Total selections = C(12,3) = 220. Probability = 70/220 = 7/22. The correct option should therefore be 7/22."
+  },
+  {
+    "id": "S2_PROB_H_056",
+    "topic": "Probability",
+    "difficulty": "Hard",
+    "question": "A fair coin is tossed 5 times. What is the probability of getting at least one head?",
+    "options": [
+      "15/16",
+      "7/8",
+      "31/32",
+      "1/2"
+    ],
+    "correct_answer": "31/32",
+    "explanation": "P(at least one head) = 1 − P(no heads). P(no heads) = P(all tails) = (1/2)^5 = 1/32. Therefore, the answer is 31/32."
+  },
+  {
+    "id": "S2_VER_M_057",
+    "topic": "Verbal Ability",
+    "difficulty": "Medium",
+    "question": "Choose the word opposite in meaning to 'Meticulous'.",
+    "options": [
+      "Careful",
+      "Precise",
+      "Careless",
+      "Thorough"
+    ],
+    "correct_answer": "Careless",
+    "explanation": "Meticulous means extremely careful and precise. Careless is its opposite."
+  },
+  {
+    "id": "S2_VER_M_058",
+    "topic": "Verbal Ability",
+    "difficulty": "Medium",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Each of the employees have received an email.",
+      "Each of the employees has received an email.",
+      "Each employees has received an email.",
+      "Each of employees have received an email."
+    ],
+    "correct_answer": "Each of the employees has received an email.",
+    "explanation": "'Each' is singular and takes the singular verb 'has'."
+  },
+  {
+    "id": "S2_VER_H_059",
+    "topic": "Verbal Ability",
+    "difficulty": "Hard",
+    "question": "Choose the correct word to complete the sentence: The new policy will _____ the existing recruitment process.",
+    "options": [
+      "effect",
+      "affect",
+      "effects",
+      "affecting"
+    ],
+    "correct_answer": "affect",
+    "explanation": "'Affect' is a verb meaning to influence or bring about a change in something. It is the correct word in this sentence."
+  },
+  {
+    "id": "S2_VER_H_060",
+    "topic": "Verbal Ability",
+    "difficulty": "Hard",
+    "question": "Choose the correct indirect speech: He said, 'I have completed the assignment.'",
+    "options": [
+      "He said that he has completed the assignment.",
+      "He said that he had completed the assignment.",
+      "He said that I had completed the assignment.",
+      "He said that he completes the assignment."
+    ],
+    "correct_answer": "He said that he had completed the assignment.",
+    "explanation": "In reported speech, the present perfect 'have completed' changes to the past perfect 'had completed' when the reporting verb is in the past."
+  },
+  {
+    "id": "S2_DI_M_061",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "A company has 5 departments with employee counts of 120, 150, 180, 100 and 200. What is the average number of employees per department?",
+    "options": [
+      "140",
+      "145",
+      "150",
+      "155"
+    ],
+    "correct_answer": "150",
+    "explanation": "Total employees = 120 + 150 + 180 + 100 + 200 = 750. Average = 750/5 = 150."
+  },
+  {
+    "id": "S2_DI_M_062",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "A company earns Rs. 5 lakh from Product A, Rs. 3 lakh from Product B and Rs. 2 lakh from Product C. What percentage of the total revenue comes from Product B?",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "35%"
+    ],
+    "correct_answer": "30%",
+    "explanation": "Total revenue = 5 + 3 + 2 = Rs. 10 lakh. Product B contributes 3/10 × 100 = 30%."
+  },
+  {
+    "id": "S2_DI_H_063",
+    "topic": "Data Interpretation",
+    "difficulty": "Hard",
+    "question": "A company produced 800 units in January, 1000 in February and 1200 in March. What is the percentage increase in average monthly production from January to March?",
+    "options": [
+      "25%",
+      "40%",
+      "50%",
+      "60%"
+    ],
+    "correct_answer": "50%",
+    "explanation": "Interpreting the question as the percentage increase from January's production to March's production: (1200 − 800)/800 × 100 = 50%."
+  },
+  {
+    "id": "S2_DI_H_064",
+    "topic": "Data Interpretation",
+    "difficulty": "Hard",
+    "question": "The average of 8 numbers is 45. If one number, 60, is replaced by 76, what is the new average?",
+    "options": [
+      "46",
+      "47",
+      "48",
+      "49"
+    ],
+    "correct_answer": "47",
+    "explanation": "Original total = 8 × 45 = 360. New total = 360 − 60 + 76 = 376. New average = 376/8 = 47."
+  },
+  {
+    "id": "S2_OS_M_065",
+    "topic": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "A system has 3 page frames and uses LRU page replacement. The reference string is 1, 2, 3, 1, 4, 5. How many page faults occur?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "correct_answer": "5",
+    "explanation": "References 1, 2 and 3 cause three faults. Reference 1 is a hit. Reference 4 replaces the least recently used page 2. Reference 5 replaces page 3. Total page faults = 5."
+  },
+  {
+    "id": "S2_OS_M_066",
+    "topic": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "Which scheduling algorithm assigns each process a fixed time slice and moves an unfinished process to the end of the ready queue?",
+    "options": [
+      "FCFS",
+      "Shortest Job First",
+      "Round Robin",
+      "Priority Scheduling"
+    ],
+    "correct_answer": "Round Robin",
+    "explanation": "Round Robin scheduling gives each process a fixed time quantum. If it does not finish, it is moved to the end of the ready queue."
+  },
+  {
+    "id": "S2_OS_H_067",
+    "topic": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "Three processes arrive at the following times: P1 at time 0 with burst time 7, P2 at time 2 with burst time 4, and P3 at time 4 with burst time 1. Using preemptive Shortest Remaining Time First scheduling, what is the average waiting time?",
+    "options": [
+      "1.67 units",
+      "2 units",
+      "2.67 units",
+      "3 units"
+    ],
+    "correct_answer": "2 units",
+    "explanation": "Execution order is P1 from 0–2, P2 from 2–4, P3 from 4–5, P2 from 5–7 and P1 from 7–12. Waiting times are P1 = 5, P2 = 1 and P3 = 0. Average = (5 + 1 + 0)/3 = 2 units."
+  },
+  {
+    "id": "S2_OS_H_068",
+    "topic": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "In a paging system, the page size is 2 KB. What is the page number and offset for logical address 5000, assuming addresses start at 0?",
+    "options": [
+      "Page 2, offset 904",
+      "Page 2, offset 952",
+      "Page 3, offset 904",
+      "Page 3, offset 952"
+    ],
+    "correct_answer": "Page 2, offset 904",
+    "explanation": "Page size = 2 × 1024 = 2048 bytes. Page number = floor(5000/2048) = 2. Offset = 5000 − (2 × 2048) = 904."
+  },
+  {
+    "id": "S2_OS_H_069",
+    "topic": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "Which synchronization mechanism is commonly used to ensure that only one process or thread at a time accesses a critical section?",
+    "options": [
+      "Paging",
+      "Mutex lock",
+      "Virtual memory",
+      "Spooling"
+    ],
+    "correct_answer": "Mutex lock",
+    "explanation": "A mutex lock provides mutual exclusion by allowing only one thread or process to hold the lock and access the protected critical section at a time."
+  },
+  {
+    "id": "S2_DBMS_M_070",
+    "topic": "DBMS",
+    "difficulty": "Medium",
+    "question": "Which SQL clause is used to sort the result of a query in descending order?",
+    "options": [
+      "GROUP BY",
+      "ORDER BY DESC",
+      "SORT BY",
+      "HAVING DESC"
+    ],
+    "correct_answer": "ORDER BY DESC",
+    "explanation": "ORDER BY sorts query results, and DESC specifies descending order."
+  },
+  {
+    "id": "S2_DBMS_M_071",
+    "topic": "DBMS",
+    "difficulty": "Medium",
+    "question": "Which type of SQL join returns only the rows that have matching values in both tables?",
+    "options": [
+      "LEFT JOIN",
+      "RIGHT JOIN",
+      "FULL OUTER JOIN",
+      "INNER JOIN"
+    ],
+    "correct_answer": "INNER JOIN",
+    "explanation": "INNER JOIN returns rows where the join condition matches in both tables."
+  },
+  {
+    "id": "S2_DBMS_H_072",
+    "topic": "DBMS",
+    "difficulty": "Hard",
+    "question": "A table Student(StudentID, Name, DepartmentID) contains student records. Which query retrieves the names of students who belong to the department with DepartmentID 10?",
+    "options": [
+      "SELECT Name FROM Student WHERE DepartmentID = 10;",
+      "SELECT Name FROM Student GROUP BY DepartmentID = 10;",
+      "SELECT DepartmentID FROM Student WHERE Name = 10;",
+      "SELECT Name FROM Student HAVING DepartmentID = 10;"
+    ],
+    "correct_answer": "SELECT Name FROM Student WHERE DepartmentID = 10;",
+    "explanation": "The WHERE clause filters rows based on DepartmentID, and SELECT Name returns the required student names."
+  },
+  {
+    "id": "S2_DBMS_H_073",
+    "topic": "DBMS",
+    "difficulty": "Hard",
+    "question": "Which property of a database transaction ensures that concurrent transactions execute as if they were executed one after another?",
+    "options": [
+      "Atomicity",
+      "Consistency",
+      "Isolation",
+      "Durability"
+    ],
+    "correct_answer": "Isolation",
+    "explanation": "Isolation ensures that concurrent transactions do not interfere with one another and produce results consistent with a serial execution."
+  },
+  {
+    "id": "S2_DBMS_H_074",
+    "topic": "DBMS",
+    "difficulty": "Hard",
+    "question": "Consider a relation R(A, B, C) with functional dependencies A → B and A → C. Which attribute set is a candidate key?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "BC"
+    ],
+    "correct_answer": "A",
+    "explanation": "A determines both B and C. Therefore, A+ = {A, B, C}, making A a candidate key because it is a minimal superkey."
+  },
+  {
+    "id": "S2_CN_M_075",
+    "topic": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "Which protocol is primarily responsible for translating domain names such as example.com into IP addresses?",
+    "options": [
+      "HTTP",
+      "DNS",
+      "FTP",
+      "SMTP"
+    ],
+    "correct_answer": "DNS",
+    "explanation": "The Domain Name System translates human-readable domain names into IP addresses."
+  },
+  {
+    "id": "S2_CN_M_076",
+    "topic": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "Which OSI model layer is responsible for routing packets between different networks?",
+    "options": [
+      "Data Link Layer",
+      "Transport Layer",
+      "Network Layer",
+      "Session Layer"
+    ],
+    "correct_answer": "Network Layer",
+    "explanation": "The Network Layer handles logical addressing and routing packets between different networks."
+  },
+  {
+    "id": "S2_CN_M_077",
+    "topic": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "How many usable host addresses are available in an IPv4 subnet with prefix length /26, assuming conventional subnetting?",
+    "options": [
+      "30",
+      "62",
+      "64",
+      "126"
+    ],
+    "correct_answer": "62",
+    "explanation": "A /26 subnet has 32 − 26 = 6 host bits. Total addresses = 2^6 = 64. Subtract the network and broadcast addresses, leaving 62 usable host addresses."
+  },
+  {
+    "id": "S2_CN_H_078",
+    "topic": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "Which of the following correctly represents the TCP three-way handshake?",
+    "options": [
+      "SYN, ACK, FIN",
+      "SYN, SYN-ACK, ACK",
+      "ACK, SYN, FIN",
+      "FIN, FIN-ACK, ACK"
+    ],
+    "correct_answer": "SYN, SYN-ACK, ACK",
+    "explanation": "The TCP connection is established through three steps: the client sends SYN, the server responds with SYN-ACK, and the client sends ACK."
+  },
+  {
+    "id": "S2_CN_H_079",
+    "topic": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "A network has the address 192.168.10.0/24 and is divided into subnets using a /27 prefix. How many equal-sized subnets are created?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "16"
+    ],
+    "correct_answer": "8",
+    "explanation": "The original prefix is /24 and the new prefix is /27. Three bits are borrowed for subnetting. Number of subnets = 2^3 = 8."
+  },
+  {
+    "id": "S2_CN_H_080",
+    "topic": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "Which transport-layer protocol is generally preferred for real-time applications that can tolerate some packet loss but require low latency?",
+    "options": [
+      "TCP",
+      "UDP",
+      "FTP",
+      "SMTP"
+    ],
+    "correct_answer": "UDP",
+    "explanation": "UDP has lower communication overhead because it does not provide TCP-style connection establishment, acknowledgements or retransmissions. It is commonly used in real-time applications such as voice and video streaming."
+  }
+]

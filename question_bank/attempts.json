@@ -1,0 +1,112 @@
+[
+    {
+        "user_id": "student_001",
+        "question_id": 1,
+        "topic": "Probability",
+        "difficulty": "Easy",
+        "student_answer": "1/2",
+        "correct": 1,
+        "time_taken": 23.92436,
+        "timestamp": "2026-11-07T17:56:27.057675"
+    },
+    {
+        "user_id": "student_001",
+        "question_id": 5,
+        "topic": "Verbal Ability",
+        "difficulty": "Medium",
+        "student_answer": "Plentiful",
+        "correct": 1,
+        "time_taken": 16.797311,
+        "timestamp": "2026-11-07T17:58:15.415459"
+    },
+    {
+        "user_id": "student_001",
+        "question_id": 5,
+        "topic": "Verbal Ability",
+        "difficulty": "Medium",
+        "student_answer": "Plentiful",
+        "correct": 1,
+        "time_taken": 3.001474,
+        "timestamp": "2026-11-07T17:58:38.940787"
+    },
+    {
+        "user_id": "student_001",
+        "question_id": 6,
+        "topic": "Data Interpretation",
+        "difficulty": "Easy",
+        "student_answer": "50",
+        "correct": 1,
+        "time_taken": 10.526057,
+        "timestamp": "2026-11-07T18:19:28.619536"
+    },
+    {
+        "user_id": "student_001",
+        "question_id": 6,
+        "topic": "Data Interpretation",
+        "difficulty": "Easy",
+        "student_answer": "50",
+        "correct": 1,
+        "time_taken": 17.530439,
+        "timestamp": "2026-11-07T18:19:46.154577"
+    },
+    {
+        "user_id": "student_001",
+        "question_id": 2,
+        "topic": "Percentages",
+        "difficulty": "Easy",
+        "student_answer": "30",
+        "correct": 1,
+        "time_taken": 17.409775,
+        "timestamp": "2026-11-07T18:24:04.883993"
+    },
+    {
+        "user_id": "student_001",
+        "question_id": 2,
+        "topic": "Percentages",
+        "difficulty": "Easy",
+        "student_answer": "30",
+        "correct": 1,
+        "time_taken": 6.866677,
+        "timestamp": "2026-11-07T18:24:11.753941"
+    },
+    {
+        "user_id": "student_001",
+        "question_id": 7,
+        "topic": "Percentages",
+        "difficulty": "Medium",
+        "student_answer": "72",
+        "correct": 1,
+        "time_taken": 4.342449,
+        "timestamp": "2026-11-07T18:24:16.239836"
+    },
+    {
+        "user_id": "student_001",
+        "question_id": 7,
+        "topic": "Percentages",
+        "difficulty": "Medium",
+        "student_answer": "72",
+        "correct": 1,
+        "time_taken": 4.836345,
+        "timestamp": "2026-11-07T18:24:21.178881"
+    },
+    {
+        "user_id": "student_001",
+        "question_id": 7,
+        "topic": "Percentages",
+        "difficulty": "Medium",
+        "student_answer": "72",
+        "correct": 1,
+        "time_taken": 8.28116,
+        "timestamp": "2026-11-07T18:24:29.562453"
+    },
+    {
+        "user_id": "student_001",
+        "question_id": 7,
+        "topic": "Percentages",
+        "difficulty": "Medium",
+        "student_answer": "72",
+        "correct": 1,
+        "time_taken": 5.433573,
+        "timestamp": "2026-11-07T18:24:35.094927"
+    }
+]

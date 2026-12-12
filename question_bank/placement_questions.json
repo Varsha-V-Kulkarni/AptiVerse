@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "PCT_M_001",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "A company's workforce increases by 20% in the first year and decreases by 10% in the second year. If the initial workforce was 2500, how many employees are there after two years?",
+    "options": [
+      "2600",
+      "2650",
+      "2700",
+      "2750"
+    ],
+    "correct_answer": "2700",
+    "explanation": "After the increase: 2500 × 1.20 = 3000. After the decrease: 3000 × 0.90 = 2700.",
+    "question_hi": "एक कंपनी के कर्मचारियों की संख्या पहले वर्ष में 20% बढ़ती है और दूसरे वर्ष में 10% घटती है। यदि प्रारंभिक कर्मचारियों की संख्या 2500 थी, तो दो वर्षों के बाद कर्मचारियों की संख्या कितनी होगी?",
+    "options_hi": [
+      "2600",
+      "2650",
+      "2700",
+      "2750"
+    ],
+    "explanation_hi": "वृद्धि के बाद: 2500 × 1.20 = 3000। कमी के बाद: 3000 × 0.90 = 2700।",
+    "correct_answer_hi": "2700",
+    "question_kn": "ಒಂದು ಕಂಪನಿಯ ಉದ್ಯೋಗಿಗಳ ಸಂಖ್ಯೆ ಮೊದಲ ವರ್ಷದಲ್ಲಿ 20% ಹೆಚ್ಚಾಗುತ್ತದೆ ಮತ್ತು ಎರಡನೇ ವರ್ಷದಲ್ಲಿ 10% ಕಡಿಮೆಯಾಗುತ್ತದೆ. ಆರಂಭದಲ್ಲಿ 2500 ಉದ್ಯೋಗಿಗಳಿದ್ದರೆ, ಎರಡು ವರ್ಷಗಳ ನಂತರ ಉದ್ಯೋಗಿಗಳ ಸಂಖ್ಯೆ ಎಷ್ಟು?",
+    "options_kn": [
+      "2600",
+      "2650",
+      "2700",
+      "2750"
+    ],
+    "explanation_kn": "ಹೆಚ್ಚಳದ ನಂತರ: 2500 × 1.20 = 3000. ಇಳಿಕೆಯ ನಂತರ: 3000 × 0.90 = 2700.",
+    "correct_answer_kn": "2700"
+  },
+  {
+    "id": "PCT_M_002",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "The price of a product is increased by 25%. By what percentage must the increased price be reduced to return to the original price?",
+    "options": [
+      "20%",
+      "22%",
+      "25%",
+      "30%"
+    ],
+    "correct_answer": "20%",
+    "explanation": "Let the original price be 100. The increased price is 125. Required reduction = 25/125 × 100 = 20%.",
+    "question_hi": "किसी उत्पाद की कीमत में 25% की वृद्धि की जाती है। मूल कीमत पर वापस लाने के लिए बढ़ी हुई कीमत में कितने प्रतिशत की कमी करनी होगी?",
+    "options_hi": [
+      "20%",
+      "22%",
+      "25%",
+      "30%"
+    ],
+    "explanation_hi": "मान लीजिए मूल कीमत 100 है। बढ़ी हुई कीमत 125 होगी। आवश्यक कमी = 25/125 × 100 = 20%।",
+    "correct_answer_hi": "20%",
+    "question_kn": "ಒಂದು ಉತ್ಪನ್ನದ ಬೆಲೆಯನ್ನು 25% ಹೆಚ್ಚಿಸಲಾಗಿದೆ. ಮೂಲ ಬೆಲೆಗೆ ಮರಳಲು ಹೆಚ್ಚಿಸಿದ ಬೆಲೆಯಲ್ಲಿ ಎಷ್ಟು ಶೇಕಡಾ ಕಡಿತ ಮಾಡಬೇಕು?",
+    "options_kn": [
+      "20%",
+      "22%",
+      "25%",
+      "30%"
+    ],
+    "explanation_kn": "ಮೂಲ ಬೆಲೆ 100 ಎಂದು ಪರಿಗಣಿಸೋಣ. ಹೆಚ್ಚಿಸಿದ ಬೆಲೆ 125. ಅಗತ್ಯ ಕಡಿತ = 25/125 × 100 = 20%.",
+    "correct_answer_kn": "20%"
+  },
+  {
+    "id": "PCT_M_003",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "In an examination, 35% of students failed Mathematics, 25% failed English, and 10% failed both. What percentage passed both subjects?",
+    "options": [
+      "40%",
+      "45%",
+      "50%",
+      "55%"
+    ],
+    "correct_answer": "50%",
+    "explanation": "Failed at least one subject = 35 + 25 − 10 = 50%. Therefore, passed both = 100 − 50 = 50%.",
+    "question_hi": "एक परीक्षा में 35% विद्यार्थी गणित में, 25% विद्यार्थी अंग्रेज़ी में और 10% विद्यार्थी दोनों विषयों में अनुत्तीर्ण हुए। दोनों विषयों में उत्तीर्ण होने वाले विद्यार्थियों का प्रतिशत कितना है?",
+    "options_hi": [
+      "40%",
+      "45%",
+      "50%",
+      "55%"
+    ],
+    "explanation_hi": "कम से कम एक विषय में अनुत्तीर्ण = 35 + 25 − 10 = 50%। इसलिए दोनों विषयों में उत्तीर्ण = 100 − 50 = 50%।",
+    "correct_answer_hi": "50%",
+    "question_kn": "ಒಂದು ಪರೀಕ್ಷೆಯಲ್ಲಿ 35% ವಿದ್ಯಾರ್ಥಿಗಳು ಗಣಿತದಲ್ಲಿ, 25% ವಿದ್ಯಾರ್ಥಿಗಳು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಮತ್ತು 10% ವಿದ್ಯಾರ್ಥಿಗಳು ಎರಡೂ ವಿಷಯಗಳಲ್ಲಿ ಅನುತ್ತೀರ್ಣರಾಗಿದ್ದಾರೆ. ಎರಡೂ ವಿಷಯಗಳಲ್ಲಿ ಉತ್ತೀರ್ಣರಾದ ವಿದ್ಯಾರ್ಥಿಗಳ ಶೇಕಡಾವಾರು ಎಷ್ಟು?",
+    "options_kn": [
+      "40%",
+      "45%",
+      "50%",
+      "55%"
+    ],
+    "explanation_kn": "ಕನಿಷ್ಠ ಒಂದು ವಿಷಯದಲ್ಲಿ ಅನುತ್ತೀರ್ಣರಾದವರು = 35 + 25 − 10 = 50%. ಆದ್ದರಿಂದ ಎರಡೂ ವಿಷಯಗಳಲ್ಲಿ ಉತ್ತೀರ್ಣರಾದವರು = 100 − 50 = 50%.",
+    "correct_answer_kn": "50%"
+  },
+  {
+    "id": "PCT_H_004",
+    "topic": "Percentages",
+    "difficulty": "Hard",
+    "question": "A candidate's salary is increased by 15%, then by 20%, and finally reduced by 10%. What is the net percentage change in salary?",
+    "options": [
+      "20.6% increase",
+      "22.4% increase",
+      "24.2% increase",
+      "25% increase"
+    ],
+    "correct_answer": "24.2% increase",
+    "explanation": "Net multiplier = 1.15 × 1.20 × 0.90 = 1.242. Therefore, the net increase is 24.2%.",
+    "question_hi": "एक उम्मीदवार के वेतन में पहले 15%, फिर 20% की वृद्धि की जाती है और अंत में 10% की कमी की जाती है। वेतन में कुल प्रतिशत परिवर्तन कितना होगा?",
+    "options_hi": [
+      "20.6% की वृद्धि",
+      "22.4% की वृद्धि",
+      "24.2% की वृद्धि",
+      "25% की वृद्धि"
+    ],
+    "explanation_hi": "कुल गुणक = 1.15 × 1.20 × 0.90 = 1.242। इसलिए कुल वृद्धि 24.2% है।",
+    "correct_answer_hi": "24.2% की वृद्धि",
+    "question_kn": "ಒಬ್ಬ ಅಭ್ಯರ್ಥಿಯ ವೇತನವನ್ನು ಮೊದಲು 15%, ನಂತರ 20% ಹೆಚ್ಚಿಸಿ, ಕೊನೆಯಲ್ಲಿ 10% ಕಡಿಮೆ ಮಾಡಲಾಗುತ್ತದೆ. ವೇತನದಲ್ಲಿನ ಒಟ್ಟು ಶೇಕಡಾವಾರು ಬದಲಾವಣೆ ಎಷ್ಟು?",
+    "options_kn": [
+      "20.6% ಹೆಚ್ಚಳ",
+      "22.4% ಹೆಚ್ಚಳ",
+      "24.2% ಹೆಚ್ಚಳ",
+      "25% ಹೆಚ್ಚಳ"
+    ],
+    "explanation_kn": "ಒಟ್ಟು ಗುಣಕ = 1.15 × 1.20 × 0.90 = 1.242. ಆದ್ದರಿಂದ ಒಟ್ಟು ಹೆಚ್ಚಳ 24.2%.",
+    "correct_answer_kn": "24.2% ಹೆಚ್ಚಳ"
+  },
+  {
+    "id": "PCT_H_005",
+    "topic": "Percentages",
+    "difficulty": "Hard",
+    "question": "A number is increased by 30% and then decreased by x%. If the final value is 91% of the original number, find x.",
+    "options": [
+      "25%",
+      "27%",
+      "30%",
+      "35%"
+    ],
+    "correct_answer": "30%",
+    "explanation": "1.30 × (1 − x/100) = 0.91. Therefore, 1 − x/100 = 0.70, so x = 30%.",
+    "question_hi": "एक संख्या में 30% की वृद्धि की जाती है और फिर उसमें x% की कमी की जाती है। यदि अंतिम मान मूल संख्या का 91% है, तो x ज्ञात कीजिए।",
+    "options_hi": [
+      "25%",
+      "27%",
+      "30%",
+      "35%"
+    ],
+    "explanation_hi": "1.30 × (1 − x/100) = 0.91। इसलिए 1 − x/100 = 0.70, अतः x = 30%।",
+    "correct_answer_hi": "30%",
+    "question_kn": "ಒಂದು ಸಂಖ್ಯೆಯನ್ನು 30% ಹೆಚ್ಚಿಸಿ ನಂತರ x% ಕಡಿಮೆ ಮಾಡಲಾಗುತ್ತದೆ. ಅಂತಿಮ ಮೌಲ್ಯವು ಮೂಲ ಸಂಖ್ಯೆಯ 91% ಆಗಿದ್ದರೆ, x ಅನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.",
+    "options_kn": [
+      "25%",
+      "27%",
+      "30%",
+      "35%"
+    ],
+    "explanation_kn": "1.30 × (1 − x/100) = 0.91. ಆದ್ದರಿಂದ 1 − x/100 = 0.70, ಹೀಗಾಗಿ x = 30%.",
+    "correct_answer_kn": "30%"
+  },
+  {
+    "id": "TW_M_006",
+    "topic": "Time and Work",
+    "difficulty": "Medium",
+    "question": "A can complete a job in 12 days and B in 18 days. They work together for 4 days, after which A leaves. How many more days will B take to finish the remaining work?",
+    "options": [
+      "6 days",
+      "7 days",
+      "8 days",
+      "9 days"
+    ],
+    "correct_answer": "8 days",
+    "explanation": "Together they complete 1/12 + 1/18 = 5/36 per day. In 4 days they complete 5/9. Remaining work is 4/9. B takes (4/9) ÷ (1/18) = 8 days.",
+    "question_hi": "A एक काम को 12 दिनों में और B उसी काम को 18 दिनों में पूरा कर सकता है। वे 4 दिनों तक एक साथ काम करते हैं, जिसके बाद A काम छोड़ देता है। शेष काम पूरा करने में B को और कितने दिन लगेंगे?",
+    "options_hi": [
+      "6 दिन",
+      "7 दिन",
+      "8 दिन",
+      "9 दिन"
+    ],
+    "explanation_hi": "दोनों की संयुक्त कार्य दर = 1/12 + 1/18 = 5/36 प्रति दिन। 4 दिनों में वे 5/9 काम पूरा करते हैं। शेष काम 4/9 है। B को (4/9) ÷ (1/18) = 8 दिन लगेंगे।",
+    "correct_answer_hi": "8 दिन",
+    "question_kn": "A ಒಂದು ಕೆಲಸವನ್ನು 12 ದಿನಗಳಲ್ಲಿ ಮತ್ತು B ಅದೇ ಕೆಲಸವನ್ನು 18 ದಿನಗಳಲ್ಲಿ ಪೂರ್ಣಗೊಳಿಸಬಹುದು. ಅವರು 4 ದಿನಗಳ ಕಾಲ ಒಟ್ಟಿಗೆ ಕೆಲಸ ಮಾಡಿದ ನಂತರ A ಕೆಲಸವನ್ನು ನಿಲ್ಲಿಸುತ್ತಾನೆ. ಉಳಿದ ಕೆಲಸವನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು B ಗೆ ಇನ್ನೂ ಎಷ್ಟು ದಿನಗಳು ಬೇಕು?",
+    "options_kn": [
+      "6 ದಿನಗಳು",
+      "7 ದಿನಗಳು",
+      "8 ದಿನಗಳು",
+      "9 ದಿನಗಳು"
+    ],
+    "explanation_kn": "ಇಬ್ಬರ ಒಟ್ಟು ಕೆಲಸದ ದರ = 1/12 + 1/18 = ದಿನಕ್ಕೆ 5/36. 4 ದಿನಗಳಲ್ಲಿ ಅವರು 5/9 ಕೆಲಸ ಪೂರ್ಣಗೊಳಿಸುತ್ತಾರೆ. ಉಳಿದ ಕೆಲಸ 4/9. B ಗೆ (4/9) ÷ (1/18) = 8 ದಿನಗಳು ಬೇಕಾಗುತ್ತವೆ.",
+    "correct_answer_kn": "8 ದಿನಗಳು"
+  },
+  {
+    "id": "TW_M_007",
+    "topic": "Time and Work",
+    "difficulty": "Medium",
+    "question": "A and B together can complete a task in 10 days. A alone can complete it in 15 days. How long would B alone take?",
+    "options": [
+      "20 days",
+      "25 days",
+      "30 days",
+      "35 days"
+    ],
+    "correct_answer": "30 days",
+    "explanation": "B's rate = 1/10 − 1/15 = 1/30 of the work per day. Therefore, B takes 30 days.",
+    "question_hi": "A और B मिलकर किसी काम को 10 दिनों में पूरा कर सकते हैं। A अकेले उस काम को 15 दिनों में पूरा कर सकता है। B अकेले उस काम को कितने दिनों में पूरा करेगा?",
+    "options_hi": [
+      "20 दिन",
+      "25 दिन",
+      "30 दिन",
+      "35 दिन"
+    ],
+    "explanation_hi": "B की कार्य दर = 1/10 − 1/15 = प्रतिदिन काम का 1/30 भाग। इसलिए B को 30 दिन लगेंगे।",
+    "correct_answer_hi": "30 दिन",
+    "question_kn": "A ಮತ್ತು B ಒಟ್ಟಿಗೆ ಒಂದು ಕೆಲಸವನ್ನು 10 ದಿನಗಳಲ್ಲಿ ಪೂರ್ಣಗೊಳಿಸಬಹುದು. A ಒಬ್ಬನೇ ಆ ಕೆಲಸವನ್ನು 15 ದಿನಗಳಲ್ಲಿ ಪೂರ್ಣಗೊಳಿಸಬಹುದು. B ಒಬ್ಬನೇ ಆ ಕೆಲಸವನ್ನು ಎಷ್ಟು ದಿನಗಳಲ್ಲಿ ಪೂರ್ಣಗೊಳಿಸುತ್ತಾನೆ?",
+    "options_kn": [
+      "20 ದಿನಗಳು",
+      "25 ದಿನಗಳು",
+      "30 ದಿನಗಳು",
+      "35 ದಿನಗಳು"
+    ],
+    "explanation_kn": "B ಯ ಕೆಲಸದ ದರ = 1/10 − 1/15 = ದಿನಕ್ಕೆ ಕೆಲಸದ 1/30 ಭಾಗ. ಆದ್ದರಿಂದ B ಗೆ 30 ದಿನಗಳು ಬೇಕಾಗುತ್ತವೆ.",
+    "correct_answer_kn": "30 ದಿನಗಳು"
+  },
+  {
+    "id": "TW_M_008",
+    "topic": "Time and Work",
+    "difficulty": "Medium",
+    "question": "Six workers can complete a task in 15 days. After working for 5 days, two workers leave. How many additional days will the remaining workers need, assuming equal work rates?",
+    "options": [
+      "12 days",
+      "14 days",
+      "15 days",
+      "16 days"
+    ],
+    "correct_answer": "15 days",
+    "explanation": "Total work = 6 × 15 = 90 worker-days. Work completed = 6 × 5 = 30 worker-days. Remaining work = 60 worker-days. Four workers need 60/4 = 15 days.",
+    "question_hi": "छह कर्मचारी किसी काम को 15 दिनों में पूरा कर सकते हैं। 5 दिनों तक काम करने के बाद दो कर्मचारी काम छोड़ देते हैं। यदि सभी कर्मचारियों की कार्यक्षमता समान है, तो शेष कर्मचारियों को काम पूरा करने में और कितने दिन लगेंगे?",
+    "options_hi": [
+      "12 दिन",
+      "14 दिन",
+      "15 दिन",
+      "16 दिन"
+    ],
+    "explanation_hi": "कुल काम = 6 × 15 = 90 कर्मचारी-दिन। पूरा किया गया काम = 6 × 5 = 30 कर्मचारी-दिन। शेष काम = 60 कर्मचारी-दिन। चार कर्मचारियों को 60/4 = 15 दिन लगेंगे।",
+    "correct_answer_hi": "15 दिन",
+    "question_kn": "ಆರು ಕಾರ್ಮಿಕರು ಒಂದು ಕೆಲಸವನ್ನು 15 ದಿನಗಳಲ್ಲಿ ಪೂರ್ಣಗೊಳಿಸಬಹುದು. 5 ದಿನ ಕೆಲಸ ಮಾಡಿದ ನಂತರ ಇಬ್ಬರು ಕಾರ್ಮಿಕರು ಕೆಲಸ ಬಿಡುತ್ತಾರೆ. ಎಲ್ಲರ ಕೆಲಸದ ಸಾಮರ್ಥ್ಯ ಸಮಾನವಾಗಿದ್ದರೆ, ಉಳಿದ ಕಾರ್ಮಿಕರಿಗೆ ಕೆಲಸ ಪೂರ್ಣಗೊಳಿಸಲು ಇನ್ನೂ ಎಷ್ಟು ದಿನಗಳು ಬೇಕು?",
+    "options_kn": [
+      "12 ದಿನಗಳು",
+      "14 ದಿನಗಳು",
+      "15 ದಿನಗಳು",
+      "16 ದಿನಗಳು"
+    ],
+    "explanation_kn": "ಒಟ್ಟು ಕೆಲಸ = 6 × 15 = 90 ಕಾರ್ಮಿಕ-ದಿನಗಳು. ಪೂರ್ಣಗೊಳಿಸಿದ ಕೆಲಸ = 6 × 5 = 30 ಕಾರ್ಮಿಕ-ದಿನಗಳು. ಉಳಿದ ಕೆಲಸ = 60 ಕಾರ್ಮಿಕ-ದಿನಗಳು. ನಾಲ್ಕು ಕಾರ್ಮಿಕರಿಗೆ 60/4 = 15 ದಿನಗಳು ಬೇಕಾಗುತ್ತವೆ.",
+    "correct_answer_kn": "15 ದಿನಗಳು"
+  },
+  {
+    "id": "TW_H_009",
+    "topic": "Time and Work",
+    "difficulty": "Hard",
+    "question": "A can complete a job in 20 days, B in 30 days, and C in 60 days. A and B work together for 5 days. C then joins them, and all three continue until the job is complete. How many days in total does the job take?",
+    "options": [
+      "10 5/6 days",
+      "11 days",
+      "11 1/2 days",
+      "12 days"
+    ],
+    "correct_answer": "10 5/6 days",
+    "explanation": "A and B complete 1/12 of the work per day, so in 5 days they complete 5/12. Remaining work is 7/12. All three complete 1/10 per day, requiring 35/6 days. Total time = 5 + 35/6 = 10 5/6 days.",
+    "question_hi": "A एक काम को 20 दिनों में, B 30 दिनों में और C 60 दिनों में पूरा कर सकता है। A और B 5 दिनों तक एक साथ काम करते हैं। इसके बाद C भी उनके साथ जुड़ जाता है और तीनों काम पूरा होने तक काम करते हैं। काम पूरा होने में कुल कितने दिन लगेंगे?",
+    "options_hi": [
+      "10 5/6 दिन",
+      "11 दिन",
+      "11 1/2 दिन",
+      "12 दिन"
+    ],
+    "explanation_hi": "A और B प्रतिदिन 1/12 काम पूरा करते हैं। इसलिए 5 दिनों में वे 5/12 काम पूरा करेंगे। शेष काम 7/12 है। तीनों मिलकर प्रतिदिन 1/10 काम पूरा करते हैं, इसलिए शेष काम में 35/6 दिन लगेंगे। कुल समय = 5 + 35/6 = 10 5/6 दिन।",
+    "correct_answer_hi": "10 5/6 दिन",
+    "question_kn": "A ಒಂದು ಕೆಲಸವನ್ನು 20 ದಿನಗಳಲ್ಲಿ, B 30 ದಿನಗಳಲ್ಲಿ ಮತ್ತು C 60 ದಿನಗಳಲ್ಲಿ ಪೂರ್ಣಗೊಳಿಸಬಹುದು. A ಮತ್ತು B 5 ದಿನಗಳ ಕಾಲ ಒಟ್ಟಿಗೆ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ. ನಂತರ C ಕೂಡ ಅವರೊಂದಿಗೆ ಸೇರಿಕೊಳ್ಳುತ್ತಾನೆ ಮತ್ತು ಮೂವರೂ ಕೆಲಸ ಪೂರ್ಣಗೊಳ್ಳುವವರೆಗೆ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ. ಕೆಲಸ ಪೂರ್ಣಗೊಳ್ಳಲು ಒಟ್ಟು ಎಷ್ಟು ದಿನಗಳು ಬೇಕಾಗುತ್ತವೆ?",
+    "options_kn": [
+      "10 5/6 ದಿನಗಳು",
+      "11 ದಿನಗಳು",
+      "11 1/2 ದಿನಗಳು",
+      "12 ದಿನಗಳು"
+    ],
+    "explanation_kn": "A ಮತ್ತು B ದಿನಕ್ಕೆ 1/12 ಕೆಲಸ ಪೂರ್ಣಗೊಳಿಸುತ್ತಾರೆ. ಆದ್ದರಿಂದ 5 ದಿನಗಳಲ್ಲಿ 5/12 ಕೆಲಸ ಪೂರ್ಣಗೊಳ್ಳುತ್ತದೆ. ಉಳಿದ ಕೆಲಸ 7/12. ಮೂವರೂ ಸೇರಿ ದಿನಕ್ಕೆ 1/10 ಕೆಲಸ ಪೂರ್ಣಗೊಳಿಸುತ್ತಾರೆ. ಉಳಿದ ಕೆಲಸಕ್ಕೆ 35/6 ದಿನಗಳು ಬೇಕು. ಒಟ್ಟು ಸಮಯ = 5 + 35/6 = 10 5/6 ದಿನಗಳು.",
+    "correct_answer_kn": "10 5/6 ದಿನಗಳು"
+  },
+  {
+    "id": "TW_H_010",
+    "topic": "Time and Work",
+    "difficulty": "Hard",
+    "question": "A pipe fills a tank in 6 hours, while a leak empties a full tank in 9 hours. If both are open when the tank is empty, how long will it take to fill the tank?",
+    "options": [
+      "12 hours",
+      "15 hours",
+      "18 hours",
+      "20 hours"
+    ],
+    "correct_answer": "18 hours",
+    "explanation": "Net rate = 1/6 − 1/9 = 1/18 tank per hour. Therefore, the tank fills in 18 hours.",
+    "question_hi": "एक पाइप टैंक को 6 घंटे में भरता है, जबकि एक रिसाव भरे हुए टैंक को 9 घंटे में खाली कर देता है। यदि खाली टैंक में दोनों एक साथ खुले हों, तो टैंक भरने में कितना समय लगेगा?",
+    "options_hi": [
+      "12 घंटे",
+      "15 घंटे",
+      "18 घंटे",
+      "20 घंटे"
+    ],
+    "explanation_hi": "शुद्ध कार्य दर = 1/6 − 1/9 = प्रति घंटे टैंक का 1/18 भाग। इसलिए टैंक 18 घंटे में भरेगा।",
+    "correct_answer_hi": "18 घंटे",
+    "question_kn": "ಒಂದು ಪೈಪ್ ಟ್ಯಾಂಕ್ ಅನ್ನು 6 ಗಂಟೆಗಳಲ್ಲಿ ತುಂಬುತ್ತದೆ. ಒಂದು ಸೋರಿಕೆಯು ತುಂಬಿದ ಟ್ಯಾಂಕ್ ಅನ್ನು 9 ಗಂಟೆಗಳಲ್ಲಿ ಖಾಲಿ ಮಾಡುತ್ತದೆ. ಖಾಲಿ ಟ್ಯಾಂಕ್‌ನಲ್ಲಿ ಎರಡೂ ಒಂದೇ ಸಮಯದಲ್ಲಿ ತೆರೆದಿದ್ದರೆ, ಟ್ಯಾಂಕ್ ತುಂಬಲು ಎಷ್ಟು ಸಮಯ ಬೇಕಾಗುತ್ತದೆ?",
+    "options_kn": [
+      "12 ಗಂಟೆಗಳು",
+      "15 ಗಂಟೆಗಳು",
+      "18 ಗಂಟೆಗಳು",
+      "20 ಗಂಟೆಗಳು"
+    ],
+    "explanation_kn": "ನಿವ್ವಳ ಕೆಲಸದ ದರ = 1/6 − 1/9 = ಗಂಟೆಗೆ ಟ್ಯಾಂಕಿನ 1/18 ಭಾಗ. ಆದ್ದರಿಂದ ಟ್ಯಾಂಕ್ ತುಂಬಲು 18 ಗಂಟೆಗಳು ಬೇಕಾಗುತ್ತವೆ.",
+    "correct_answer_kn": "18 ಗಂಟೆಗಳು"
+  },
+  {
+    "id": "LR_M_011",
+    "topic": "Logical Reasoning",
+    "difficulty": "Medium",
+    "question": "Find the next number in the series: 3, 8, 15, 24, 35, ?",
+    "options": [
+      "46",
+      "48",
+      "50",
+      "52"
+    ],
+    "correct_answer": "48",
+    "explanation": "The differences are 5, 7, 9 and 11. The next difference is 13, so 35 + 13 = 48.",
+    "question_hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 3, 8, 15, 24, 35, ?",
+    "options_hi": [
+      "46",
+      "48",
+      "50",
+      "52"
+    ],
+    "explanation_hi": "अंतर 5, 7, 9 और 11 हैं। अगला अंतर 13 होगा। इसलिए 35 + 13 = 48।",
+    "correct_answer_hi": "48",
+    "question_kn": "ಸರಣಿಯಲ್ಲಿನ ಮುಂದಿನ ಸಂಖ್ಯೆಯನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ: 3, 8, 15, 24, 35, ?",
+    "options_kn": [
+      "46",
+      "48",
+      "50",
+      "52"
+    ],
+    "explanation_kn": "ವ್ಯತ್ಯಾಸಗಳು 5, 7, 9 ಮತ್ತು 11 ಆಗಿವೆ. ಮುಂದಿನ ವ್ಯತ್ಯಾಸ 13. ಆದ್ದರಿಂದ 35 + 13 = 48.",
+    "correct_answer_kn": "48"
+  },
+  {
+    "id": "LR_M_012",
+    "topic": "Logical Reasoning",
+    "difficulty": "Medium",
+    "question": "If TABLE is coded as UBCMF by shifting each letter one position forward in the alphabet, how is CHAIR coded?",
+    "options": [
+      "DIBJS",
+      "DIBIR",
+      "DHBJS",
+      "DICJS"
+    ],
+    "correct_answer": "DIBJS",
+    "explanation": "Shift each letter one position forward: C→D, H→I, A→B, I→J and R→S.",
+    "question_hi": "यदि TABLE को वर्णमाला के प्रत्येक अक्षर को एक स्थान आगे बढ़ाकर UBCMF लिखा जाता है, तो CHAIR को कैसे लिखा जाएगा?",
+    "options_hi": [
+      "DIBJS",
+      "DIBIR",
+      "DHBJS",
+      "DICJS"
+    ],
+    "explanation_hi": "प्रत्येक अक्षर को एक स्थान आगे बढ़ाएँ: C→D, H→I, A→B, I→J और R→S।",
+    "correct_answer_hi": "DIBJS",
+    "question_kn": "TABLE ಅನ್ನು ವರ್ಣಮಾಲೆಯ ಪ್ರತಿಯೊಂದು ಅಕ್ಷರವನ್ನು ಒಂದು ಸ್ಥಾನ ಮುಂದಕ್ಕೆ ಸರಿಸಿ UBCMF ಎಂದು ಸಂಕೇತಿಸಿದರೆ, CHAIR ಅನ್ನು ಹೇಗೆ ಸಂಕೇತಿಸಲಾಗುತ್ತದೆ?",
+    "options_kn": [
+      "DIBJS",
+      "DIBIR",
+      "DHBJS",
+      "DICJS"
+    ],
+    "explanation_kn": "ಪ್ರತಿಯೊಂದು ಅಕ್ಷರವನ್ನು ಒಂದು ಸ್ಥಾನ ಮುಂದಕ್ಕೆ ಸರಿಸಿ: C→D, H→I, A→B, I→J ಮತ್ತು R→S.",
+    "correct_answer_kn": "DIBJS"
+  },
+  {
+    "id": "LR_M_013",
+    "topic": "Logical Reasoning",
+    "difficulty": "Medium",
+    "question": "Five people P, Q, R, S and T sit in a row. Q is immediately to the right of P. R is at the left end. S is not next to R. T is at the right end. Who sits in the middle?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "correct_answer": "Q",
+    "explanation": "The arrangement is R, P, Q, S, T. Q is in the middle.",
+    "question_hi": "पाँच व्यक्ति P, Q, R, S और T एक पंक्ति में बैठे हैं। Q, P के ठीक दाईं ओर बैठा है। R सबसे बाएँ छोर पर है। S, R के पास नहीं बैठा है। T सबसे दाएँ छोर पर है। बीच में कौन बैठा है?",
+    "options_hi": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "explanation_hi": "बैठने का क्रम R, P, Q, S, T है। Q बीच में बैठा है।",
+    "correct_answer_hi": "Q",
+    "question_kn": "P, Q, R, S ಮತ್ತು T ಎಂಬ ಐದು ಜನರು ಒಂದು ಸಾಲಿನಲ್ಲಿ ಕುಳಿತಿದ್ದಾರೆ. Q, P ಯ ತಕ್ಷಣ ಬಲಭಾಗದಲ್ಲಿ ಕುಳಿತಿದ್ದಾನೆ. R ಎಡ ತುದಿಯಲ್ಲಿದ್ದಾನೆ. S, R ನ ಪಕ್ಕದಲ್ಲಿ ಕುಳಿತಿಲ್ಲ. T ಬಲ ತುದಿಯಲ್ಲಿದ್ದಾನೆ. ಮಧ್ಯದಲ್ಲಿ ಯಾರು ಕುಳಿತಿದ್ದಾರೆ?",
+    "options_kn": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "explanation_kn": "ಕುಳಿತುಕೊಳ್ಳುವ ಕ್ರಮ R, P, Q, S, T ಆಗಿದೆ. Q ಮಧ್ಯದಲ್ಲಿ ಕುಳಿತಿದ್ದಾನೆ.",
+    "correct_answer_kn": "Q"
+  },
+  {
+    "id": "LR_H_014",
+    "topic": "Logical Reasoning",
+    "difficulty": "Hard",
+    "question": "Statements: All analysts are graduates. Some graduates are programmers. Conclusions: I. Some analysts are programmers. II. Some programmers are graduates. Which conclusion follows?",
+    "options": [
+      "Only I",
+      "Only II",
+      "Both I and II",
+      "Neither I nor II"
+    ],
+    "correct_answer": "Only II",
+    "explanation": "The statement that some graduates are programmers implies that some programmers are graduates. There is no definite relationship proving that any analyst is a programmer.",
+    "question_hi": "कथन: सभी विश्लेषक स्नातक हैं। कुछ स्नातक प्रोग्रामर हैं। निष्कर्ष: I. कुछ विश्लेषक प्रोग्रामर हैं। II. कुछ प्रोग्रामर स्नातक हैं। कौन-सा निष्कर्ष सही है?",
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "I और II दोनों",
+      "न तो I और न ही II"
+    ],
+    "explanation_hi": "कुछ स्नातक प्रोग्रामर हैं, इससे यह सिद्ध होता है कि कुछ प्रोग्रामर स्नातक हैं। विश्लेषकों और प्रोग्रामरों के बीच कोई निश्चित संबंध सिद्ध नहीं होता।",
+    "correct_answer_hi": "केवल II",
+    "question_kn": "ಹೇಳಿಕೆಗಳು: ಎಲ್ಲಾ ವಿಶ್ಲೇಷಕರು ಪದವೀಧರರು. ಕೆಲವು ಪದವೀಧರರು ಪ್ರೋಗ್ರಾಮರ್‌ಗಳಾಗಿದ್ದಾರೆ. ತೀರ್ಮಾನಗಳು: I. ಕೆಲವು ವಿಶ್ಲೇಷಕರು ಪ್ರೋಗ್ರಾಮರ್‌ಗಳಾಗಿದ್ದಾರೆ. II. ಕೆಲವು ಪ್ರೋಗ್ರಾಮರ್‌ಗಳು ಪದವೀಧರರಾಗಿದ್ದಾರೆ. ಯಾವ ತೀರ್ಮಾನ ಸರಿಯಾಗಿದೆ?",
+    "options_kn": [
+      "I ಮಾತ್ರ",
+      "II ಮಾತ್ರ",
+      "I ಮತ್ತು II ಎರಡೂ",
+      "I ಅಥವಾ II ಯಾವುದೂ ಅಲ್ಲ"
+    ],
+    "explanation_kn": "ಕೆಲವು ಪದವೀಧರರು ಪ್ರೋಗ್ರಾಮರ್‌ಗಳಾಗಿದ್ದಾರೆ ಎಂಬ ಹೇಳಿಕೆಯಿಂದ ಕೆಲವು ಪ್ರೋಗ್ರಾಮರ್‌ಗಳು ಪದವೀಧರರಾಗಿದ್ದಾರೆ ಎಂಬುದು ಸಾಬೀತಾಗುತ್ತದೆ. ವಿಶ್ಲೇಷಕರು ಮತ್ತು ಪ್ರೋಗ್ರಾಮರ್‌ಗಳ ನಡುವೆ ಖಚಿತ ಸಂಬಂಧವಿಲ್ಲ.",
+    "correct_answer_kn": "II ಮಾತ್ರ"
+  },
+  {
+    "id": "LR_H_015",
+    "topic": "Logical Reasoning",
+    "difficulty": "Hard",
+    "question": "A is the brother of B. B is the daughter of C. D is the father of C. How is A related to D?",
+    "options": [
+      "Son",
+      "Grandson",
+      "Nephew",
+      "Cannot be determined"
+    ],
+    "correct_answer": "Grandson",
+    "explanation": "A and B are siblings, and B is C's daughter, so A is also C's child. D is C's father. Since A is male, A is D's grandson.",
+    "question_hi": "A, B का भाई है। B, C की बेटी है। D, C का पिता है। A का D से क्या संबंध है?",
+    "options_hi": [
+      "पुत्र",
+      "पोता",
+      "भतीजा",
+      "निर्धारित नहीं किया जा सकता"
+    ],
+    "explanation_hi": "A और B भाई-बहन हैं तथा B, C की बेटी है, इसलिए A भी C की संतान है। D, C का पिता है। A पुरुष है, इसलिए वह D का पोता है।",
+    "correct_answer_hi": "पोता",
+    "question_kn": "A, B ಯ ಸಹೋದರ. B, C ಯ ಮಗಳು. D, C ಯ ತಂದೆ. A ಗೆ D ಯೊಂದಿಗೆ ಏನು ಸಂಬಂಧ?",
+    "options_kn": [
+      "ಮಗ",
+      "ಮೊಮ್ಮಗ",
+      "ಸೋದರಳಿಯ",
+      "ನಿರ್ಧರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ"
+    ],
+    "explanation_kn": "A ಮತ್ತು B ಸಹೋದರ-ಸಹೋದರಿಯರು. B, C ಯ ಮಗಳಾದ್ದರಿಂದ A ಕೂಡ C ಯ ಮಗು. D, C ಯ ತಂದೆ. A ಗಂಡು ಮಗುವಾದ್ದರಿಂದ D ಯ ಮೊಮ್ಮಗ.",
+    "correct_answer_kn": "ಮೊಮ್ಮಗ"
+  },
+  {
+    "id": "PROB_M_016",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "Two fair dice are rolled. What is the probability that their sum is 9?",
+    "options": [
+      "1/6",
+      "1/9",
+      "1/12",
+      "1/18"
+    ],
+    "correct_answer": "1/9",
+    "explanation": "There are 36 equally likely outcomes. A sum of 9 occurs in 4 outcomes: (3,6), (4,5), (5,4) and (6,3). Probability = 4/36 = 1/9.",
+    "question_hi": "दो निष्पक्ष पासे फेंके जाते हैं। उनके अंकों का योग 9 होने की प्रायिकता कितनी है?",
+    "options_hi": [
+      "1/6",
+      "1/9",
+      "1/12",
+      "1/18"
+    ],
+    "explanation_hi": "कुल 36 समान रूप से संभावित परिणाम हैं। योग 9 चार परिणामों में आता है: (3,6), (4,5), (5,4) और (6,3)। प्रायिकता = 4/36 = 1/9।",
+    "correct_answer_hi": "1/9",
+    "question_kn": "ಎರಡು ನ್ಯಾಯಸಮ್ಮತ ದಾಳಗಳನ್ನು ಎಸೆಯಲಾಗುತ್ತದೆ. ಅವುಗಳ ಮೊತ್ತ 9 ಆಗುವ ಸಂಭವನೀಯತೆ ಎಷ್ಟು?",
+    "options_kn": [
+      "1/6",
+      "1/9",
+      "1/12",
+      "1/18"
+    ],
+    "explanation_kn": "ಒಟ್ಟು 36 ಸಮಾನ ಸಂಭವನೀಯ ಫಲಿತಾಂಶಗಳಿವೆ. ಮೊತ್ತ 9 ಆಗುವ ನಾಲ್ಕು ಫಲಿತಾಂಶಗಳು: (3,6), (4,5), (5,4) ಮತ್ತು (6,3). ಸಂಭವನೀಯತೆ = 4/36 = 1/9.",
+    "correct_answer_kn": "1/9"
+  },
+  {
+    "id": "PROB_M_017",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "A bag contains 5 red, 4 blue and 3 green balls. Two balls are selected at random without replacement. What is the probability that both are blue?",
+    "options": [
+      "1/11",
+      "1/9",
+      "1/6",
+      "2/11"
+    ],
+    "correct_answer": "1/11",
+    "explanation": "Probability = (4/12) × (3/11) = 12/132 = 1/11.",
+    "question_hi": "एक थैले में 5 लाल, 4 नीली और 3 हरी गेंदें हैं। बिना वापस रखे यादृच्छिक रूप से दो गेंदें चुनी जाती हैं। दोनों गेंदें नीली होने की प्रायिकता कितनी है?",
+    "options_hi": [
+      "1/11",
+      "1/9",
+      "1/6",
+      "2/11"
+    ],
+    "explanation_hi": "प्रायिकता = (4/12) × (3/11) = 12/132 = 1/11।",
+    "correct_answer_hi": "1/11",
+    "question_kn": "ಒಂದು ಚೀಲದಲ್ಲಿ 5 ಕೆಂಪು, 4 ನೀಲಿ ಮತ್ತು 3 ಹಸಿರು ಚೆಂಡುಗಳಿವೆ. ಮರಳಿ ಹಾಕದೆ ಯಾದೃಚ್ಛಿಕವಾಗಿ ಎರಡು ಚೆಂಡುಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗುತ್ತದೆ. ಎರಡೂ ಚೆಂಡುಗಳು ನೀಲಿಯಾಗಿರುವ ಸಂಭವನೀಯತೆ ಎಷ್ಟು?",
+    "options_kn": [
+      "1/11",
+      "1/9",
+      "1/6",
+      "2/11"
+    ],
+    "explanation_kn": "ಸಂಭವನೀಯತೆ = (4/12) × (3/11) = 12/132 = 1/11.",
+    "correct_answer_kn": "1/11"
+  },
+  {
+    "id": "PROB_M_018",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "A fair coin is tossed 4 times. What is the probability of getting exactly 3 heads?",
+    "options": [
+      "1/4",
+      "3/8",
+      "1/2",
+      "5/8"
+    ],
+    "correct_answer": "1/4",
+    "explanation": "There are 4 ways to choose which toss is tails, out of 2^4 = 16 equally likely outcomes. Probability = 4/16 = 1/4.",
+    "question_hi": "एक निष्पक्ष सिक्के को 4 बार उछाला जाता है। ठीक 3 बार चित आने की प्रायिकता कितनी है?",
+    "options_hi": [
+      "1/4",
+      "3/8",
+      "1/2",
+      "5/8"
+    ],
+    "explanation_hi": "कुल 2^4 = 16 समान रूप से संभावित परिणाम हैं। एक बार पट आने के 4 तरीके हैं। प्रायिकता = 4/16 = 1/4।",
+    "correct_answer_hi": "1/4",
+    "question_kn": "ಒಂದು ನ್ಯಾಯಸಮ್ಮತ ನಾಣ್ಯವನ್ನು 4 ಬಾರಿ ಎಸೆಯಲಾಗುತ್ತದೆ. ನಿಖರವಾಗಿ 3 ಬಾರಿ ಹೆಡ್ ಬರುವ ಸಂಭವನೀಯತೆ ಎಷ್ಟು?",
+    "options_kn": [
+      "1/4",
+      "3/8",
+      "1/2",
+      "5/8"
+    ],
+    "explanation_kn": "ಒಟ್ಟು 2^4 = 16 ಸಮಾನ ಸಂಭವನೀಯ ಫಲಿತಾಂಶಗಳಿವೆ. ಒಂದು ಬಾರಿ ಟೇಲ್ ಬರುವ 4 ವಿಧಾನಗಳಿವೆ. ಸಂಭವನೀಯತೆ = 4/16 = 1/4.",
+    "correct_answer_kn": "1/4"
+  },
+  {
+    "id": "PROB_H_019",
+    "topic": "Probability",
+    "difficulty": "Hard",
+    "question": "A box contains 6 defective and 14 non-defective items. Two items are selected without replacement. What is the probability that at least one is defective?",
+    "options": [
+      "99/190",
+      "9/19",
+      "11/19",
+      "13/19"
+    ],
+    "correct_answer": "99/190",
+    "explanation": "P(at least one defective) = 1 − P(both non-defective) = 1 − (14/20 × 13/19) = 1 − 182/380 = 198/380 = 99/190.",
+    "question_hi": "एक डिब्बे में 6 दोषपूर्ण और 14 दोषरहित वस्तुएँ हैं। बिना वापस रखे दो वस्तुएँ चुनी जाती हैं। कम से कम एक वस्तु दोषपूर्ण होने की प्रायिकता कितनी है?",
+    "options_hi": [
+      "99/190",
+      "9/19",
+      "11/19",
+      "13/19"
+    ],
+    "explanation_hi": "कम से कम एक दोषपूर्ण वस्तु की प्रायिकता = 1 − दोनों दोषरहित होने की प्रायिकता = 1 − (14/20 × 13/19) = 1 − 182/380 = 198/380 = 99/190।",
+    "correct_answer_hi": "99/190",
+    "question_kn": "ಒಂದು ಪೆಟ್ಟಿಗೆಯಲ್ಲಿ 6 ದೋಷಯುಕ್ತ ಮತ್ತು 14 ದೋಷರಹಿತ ವಸ್ತುಗಳಿವೆ. ಮರಳಿ ಹಾಕದೆ ಎರಡು ವಸ್ತುಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗುತ್ತದೆ. ಕನಿಷ್ಠ ಒಂದು ವಸ್ತು ದೋಷಯುಕ್ತವಾಗಿರುವ ಸಂಭವನೀಯತೆ ಎಷ್ಟು?",
+    "options_kn": [
+      "99/190",
+      "9/19",
+      "11/19",
+      "13/19"
+    ],
+    "explanation_kn": "ಕನಿಷ್ಠ ಒಂದು ದೋಷಯುಕ್ತ ವಸ್ತುವಿನ ಸಂಭವನೀಯತೆ = 1 − ಎರಡೂ ದೋಷರಹಿತವಾಗಿರುವ ಸಂಭವನೀಯತೆ = 1 − (14/20 × 13/19) = 1 − 182/380 = 198/380 = 99/190.",
+    "correct_answer_kn": "99/190"
+  },
+  {
+    "id": "PROB_H_020",
+    "topic": "Probability",
+    "difficulty": "Hard",
+    "question": "Three cards are drawn from a standard 52-card deck without replacement. What is the probability that all three are aces?",
+    "options": [
+      "1/5525",
+      "1/1325",
+      "1/22100",
+      "1/2704"
+    ],
+    "correct_answer": "1/5525",
+    "explanation": "Probability = (4/52) × (3/51) × (2/50) = 24/132600 = 1/5525.",
+    "question_hi": "52 पत्तों की एक मानक गड्डी से बिना वापस रखे तीन पत्ते निकाले जाते हैं। तीनों पत्ते इक्के होने की प्रायिकता कितनी है?",
+    "options_hi": [
+      "1/5525",
+      "1/1325",
+      "1/22100",
+      "1/2704"
+    ],
+    "explanation_hi": "प्रायिकता = (4/52) × (3/51) × (2/50) = 24/132600 = 1/5525।",
+    "correct_answer_hi": "1/5525",
+    "question_kn": "52 ಎಲೆಗಳಿರುವ ಸಾಮಾನ್ಯ ಇಸ್ಪೀಟ್ ಕಟ್ಟುಗಳಿಂದ ಮರಳಿ ಹಾಕದೆ ಮೂರು ಎಲೆಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಲಾಗುತ್ತದೆ. ಮೂರೂ ಎಲೆಗಳು ಏಸ್ ಆಗಿರುವ ಸಂಭವನೀಯತೆ ಎಷ್ಟು?",
+    "options_kn": [
+      "1/5525",
+      "1/1325",
+      "1/22100",
+      "1/2704"
+    ],
+    "explanation_kn": "ಸಂಭವನೀಯತೆ = (4/52) × (3/51) × (2/50) = 24/132600 = 1/5525.",
+    "correct_answer_kn": "1/5525"
+  },
+  {
+    "id": "VER_M_021",
+    "topic": "Verbal Ability",
+    "difficulty": "Medium",
+    "question": "Choose the word closest in meaning to 'pragmatic'.",
+    "options": [
+      "Idealistic",
+      "Practical",
+      "Emotional",
+      "Careless"
+    ],
+    "correct_answer": "Practical",
+    "explanation": "Pragmatic means dealing with things sensibly and realistically, based on practical considerations.",
+    "question_hi": "'Pragmatic' शब्द के सबसे निकट अर्थ वाला शब्द चुनिए।",
+    "options_hi": [
+      "आदर्शवादी",
+      "व्यावहारिक",
+      "भावुक",
+      "लापरवाह"
+    ],
+    "explanation_hi": "Pragmatic का अर्थ है व्यावहारिक विचारों के आधार पर समझदारी और वास्तविकता के साथ काम करना।",
+    "correct_answer_hi": "व्यावहारिक",
+    "question_kn": "'Pragmatic' ಪದಕ್ಕೆ ಅತ್ಯಂತ ಹತ್ತಿರದ ಅರ್ಥವನ್ನು ಹೊಂದಿರುವ ಪದವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+    "options_kn": [
+      "ಆದರ್ಶವಾದಿ",
+      "ಪ್ರಾಯೋಗಿಕ",
+      "ಭಾವನಾತ್ಮಕ",
+      "ಅಜಾಗರೂಕ"
+    ],
+    "explanation_kn": "Pragmatic ಎಂದರೆ ಪ್ರಾಯೋಗಿಕ ವಿಚಾರಗಳನ್ನು ಆಧರಿಸಿ ವಿವೇಕದಿಂದ ಮತ್ತು ವಾಸ್ತವಿಕವಾಗಿ ವರ್ತಿಸುವುದು.",
+    "correct_answer_kn": "ಪ್ರಾಯೋಗಿಕ"
+  },
+  {
+    "id": "VER_M_022",
+    "topic": "Verbal Ability",
+    "difficulty": "Medium",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "Neither of the candidates have submitted their forms.",
+      "Neither of the candidates has submitted the required form.",
+      "Neither candidates has submitted their form.",
+      "Neither of candidates have submitted a form."
+    ],
+    "correct_answer": "Neither of the candidates has submitted the required form.",
+    "explanation": "'Neither' is singular in this construction, so it takes the singular verb 'has'.",
+    "question_hi": "व्याकरण की दृष्टि से सही वाक्य चुनिए।",
+    "options_hi": [
+      "दोनों उम्मीदवारों में से किसी ने भी अपने फॉर्म जमा नहीं किए हैं।",
+      "दोनों उम्मीदवारों में से किसी ने भी आवश्यक फॉर्म जमा नहीं किया है।",
+      "न तो उम्मीदवारों ने अपना फॉर्म जमा किया है।",
+      "उम्मीदवारों में से किसी ने भी फॉर्म जमा नहीं किया है।"
+    ],
+    "explanation_hi": "'Neither' इस वाक्य संरचना में एकवचन है, इसलिए इसके साथ एकवचन क्रिया 'has' का प्रयोग होता है।",
+    "correct_answer_hi": "दोनों उम्मीदवारों में से किसी ने भी आवश्यक फॉर्म जमा नहीं किया है।",
+    "question_kn": "ವ್ಯಾಕರಣದ ದೃಷ್ಟಿಯಿಂದ ಸರಿಯಾದ ವಾಕ್ಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+    "options_kn": [
+      "ಅಭ್ಯರ್ಥಿಗಳಲ್ಲಿ ಯಾರೂ ತಮ್ಮ ಅರ್ಜಿಗಳನ್ನು ಸಲ್ಲಿಸಿಲ್ಲ.",
+      "ಅಭ್ಯರ್ಥಿಗಳಲ್ಲಿ ಯಾರೂ ಅಗತ್ಯವಿರುವ ಅರ್ಜಿಯನ್ನು ಸಲ್ಲಿಸಿಲ್ಲ.",
+      "ಯಾವ ಅಭ್ಯರ್ಥಿಯೂ ತಮ್ಮ ಅರ್ಜಿಯನ್ನು ಸಲ್ಲಿಸಿಲ್ಲ.",
+      "ಅಭ್ಯರ್ಥಿಗಳಲ್ಲಿ ಯಾರೂ ಒಂದು ಅರ್ಜಿಯನ್ನು ಸಲ್ಲಿಸಿಲ್ಲ."
+    ],
+    "explanation_kn": "'Neither' ಈ ವಾಕ್ಯ ರಚನೆಯಲ್ಲಿ ಏಕವಚನವಾಗಿರುವುದರಿಂದ, ಅದರೊಂದಿಗೆ ಏಕವಚನ ಕ್ರಿಯಾಪದ 'has' ಬಳಸಲಾಗುತ್ತದೆ.",
+    "correct_answer_kn": "ಅಭ್ಯರ್ಥಿಗಳಲ್ಲಿ ಯಾರೂ ಅಗತ್ಯವಿರುವ ಅರ್ಜಿಯನ್ನು ಸಲ್ಲಿಸಿಲ್ಲ."
+  },
+  {
+    "id": "VER_M_023",
+    "topic": "Verbal Ability",
+    "difficulty": "Medium",
+    "question": "Choose the correct word to complete the sentence: The manager insisted that the report _____ submitted before the meeting.",
+    "options": [
+      "is",
+      "was",
+      "be",
+      "has been"
+    ],
+    "correct_answer": "be",
+    "explanation": "In this formal construction expressing a demand, the subjunctive form 'be submitted' is used.",
+    "question_hi": "वाक्य को पूरा करने के लिए सही शब्द चुनिए: प्रबंधक ने ज़ोर दिया कि रिपोर्ट बैठक से पहले ____ जमा की जाए।",
+    "options_hi": [
+      "is",
+      "was",
+      "be",
+      "has been"
+    ],
+    "explanation_hi": "माँग व्यक्त करने वाली इस औपचारिक वाक्य संरचना में subjunctive रूप 'be submitted' का प्रयोग किया जाता है।",
+    "correct_answer_hi": "be",
+    "question_kn": "ವಾಕ್ಯವನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ಸರಿಯಾದ ಪದವನ್ನು ಆಯ್ಕೆಮಾಡಿ: ಸಭೆಗೆ ಮೊದಲು ವರದಿಯನ್ನು ಸಲ್ಲಿಸಬೇಕು ಎಂದು ವ್ಯವಸ್ಥಾಪಕರು ಒತ್ತಾಯಿಸಿದರು.",
+    "options_kn": [
+      "is",
+      "was",
+      "be",
+      "has been"
+    ],
+    "explanation_kn": "ಬೇಡಿಕೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುವ ಈ ಔಪಚಾರಿಕ ವಾಕ್ಯ ರಚನೆಯಲ್ಲಿ subjunctive ರೂಪವಾದ 'be submitted' ಅನ್ನು ಬಳಸಲಾಗುತ್ತದೆ.",
+    "correct_answer_kn": "be"
+  },
+  {
+    "id": "VER_H_024",
+    "topic": "Verbal Ability",
+    "difficulty": "Hard",
+    "question": "Choose the sentence that best expresses the meaning of: 'The proposal was rejected because it was not economically viable.'",
+    "options": [
+      "The proposal was rejected because it was not financially practical.",
+      "The proposal was rejected because it was technically impossible.",
+      "The proposal was rejected because it was unpopular.",
+      "The proposal was rejected because it was submitted late."
+    ],
+    "correct_answer": "The proposal was rejected because it was not financially practical.",
+    "explanation": "'Economically viable' means financially practical or capable of being carried out successfully.",
+    "question_hi": "इस वाक्य का सबसे सही अर्थ व्यक्त करने वाला विकल्प चुनिए: 'The proposal was rejected because it was not economically viable.'",
+    "options_hi": [
+      "प्रस्ताव अस्वीकार कर दिया गया क्योंकि वह आर्थिक रूप से व्यावहारिक नहीं था।",
+      "प्रस्ताव अस्वीकार कर दिया गया क्योंकि वह तकनीकी रूप से असंभव था।",
+      "प्रस्ताव अस्वीकार कर दिया गया क्योंकि वह लोकप्रिय नहीं था।",
+      "प्रस्ताव अस्वीकार कर दिया गया क्योंकि उसे देर से जमा किया गया था।"
+    ],
+    "explanation_hi": "'Economically viable' का अर्थ है आर्थिक रूप से व्यावहारिक या सफलतापूर्वक लागू किए जाने योग्य।",
+    "correct_answer_hi": "प्रस्ताव अस्वीकार कर दिया गया क्योंकि वह आर्थिक रूप से व्यावहारिक नहीं था।",
+    "question_kn": "ಈ ವಾಕ್ಯದ ಅರ್ಥವನ್ನು ಅತ್ಯುತ್ತಮವಾಗಿ ವ್ಯಕ್ತಪಡಿಸುವ ಆಯ್ಕೆಯನ್ನು ಆರಿಸಿ: 'The proposal was rejected because it was not economically viable.'",
+    "options_kn": [
+      "ಆ ಪ್ರಸ್ತಾವನೆಯನ್ನು ಆರ್ಥಿಕವಾಗಿ ಕಾರ್ಯಸಾಧ್ಯವಾಗಿರದ ಕಾರಣ ತಿರಸ್ಕರಿಸಲಾಯಿತು.",
+      "ಆ ಪ್ರಸ್ತಾವನೆಯನ್ನು ತಾಂತ್ರಿಕವಾಗಿ ಅಸಾಧ್ಯವಾಗಿದ್ದ ಕಾರಣ ತಿರಸ್ಕರಿಸಲಾಯಿತು.",
+      "ಆ ಪ್ರಸ್ತಾವನೆಯನ್ನು ಜನಪ್ರಿಯವಾಗಿರದ ಕಾರಣ ತಿರಸ್ಕರಿಸಲಾಯಿತು.",
+      "ಆ ಪ್ರಸ್ತಾವನೆಯನ್ನು ತಡವಾಗಿ ಸಲ್ಲಿಸಿದ ಕಾರಣ ತಿರಸ್ಕರಿಸಲಾಯಿತು."
+    ],
+    "explanation_kn": "'Economically viable' ಎಂದರೆ ಆರ್ಥಿಕವಾಗಿ ಕಾರ್ಯಸಾಧ್ಯವಾದ ಅಥವಾ ಯಶಸ್ವಿಯಾಗಿ ಜಾರಿಗೆ ತರಬಹುದಾದದ್ದು.",
+    "correct_answer_kn": "ಆ ಪ್ರಸ್ತಾವನೆಯನ್ನು ಆರ್ಥಿಕವಾಗಿ ಕಾರ್ಯಸಾಧ್ಯವಾಗಿರದ ಕಾರಣ ತಿರಸ್ಕರಿಸಲಾಯಿತು."
+  },
+  {
+    "id": "VER_H_025",
+    "topic": "Verbal Ability",
+    "difficulty": "Hard",
+    "question": "Choose the best replacement for the phrase: 'Had I knew about the interview, I would have prepared better.'",
+    "options": [
+      "Had I known about the interview",
+      "If I have known about the interview",
+      "Had I know about the interview",
+      "If I knew about the interview"
+    ],
+    "correct_answer": "Had I known about the interview",
+    "explanation": "This is a third conditional inversion. 'Had' is followed by the past participle 'known'.",
+    "question_hi": "इस वाक्यांश के लिए सबसे अच्छा विकल्प चुनिए: 'Had I knew about the interview, I would have prepared better.'",
+    "options_hi": [
+      "Had I known about the interview",
+      "If I have known about the interview",
+      "Had I know about the interview",
+      "If I knew about the interview"
+    ],
+    "explanation_hi": "यह third conditional inversion है। 'Had' के बाद past participle 'known' का प्रयोग होता है।",
+    "correct_answer_hi": "Had I known about the interview",
+    "question_kn": "ಈ ವಾಕ್ಯಭಾಗಕ್ಕೆ ಅತ್ಯುತ್ತಮ ಪರ್ಯಾಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ: 'Had I knew about the interview, I would have prepared better.'",
+    "options_kn": [
+      "Had I known about the interview",
+      "If I have known about the interview",
+      "Had I know about the interview",
+      "If I knew about the interview"
+    ],
+    "explanation_kn": "ಇದು third conditional inversion ಆಗಿದೆ. 'Had' ನಂತರ past participle 'known' ಅನ್ನು ಬಳಸಬೇಕು.",
+    "correct_answer_kn": "Had I known about the interview"
+  },
+  {
+    "id": "DI_M_026",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "A company sold 120, 150, 180 and 210 units in four consecutive quarters. What was the percentage increase in sales from the first quarter to the fourth quarter?",
+    "options": [
+      "50%",
+      "60%",
+      "70%",
+      "75%"
+    ],
+    "correct_answer": "75%",
+    "explanation": "Increase = 210 − 120 = 90. Percentage increase = 90/120 × 100 = 75%.",
+    "question_hi": "एक कंपनी ने लगातार चार तिमाहियों में 120, 150, 180 और 210 इकाइयाँ बेचीं। पहली तिमाही से चौथी तिमाही तक बिक्री में प्रतिशत वृद्धि कितनी थी?",
+    "options_hi": [
+      "50%",
+      "60%",
+      "70%",
+      "75%"
+    ],
+    "explanation_hi": "वृद्धि = 210 − 120 = 90। प्रतिशत वृद्धि = 90/120 × 100 = 75%।",
+    "correct_answer_hi": "75%",
+    "question_kn": "ಒಂದು ಕಂಪನಿಯು ಸತತ ನಾಲ್ಕು ತ್ರೈಮಾಸಿಕಗಳಲ್ಲಿ 120, 150, 180 ಮತ್ತು 210 ಘಟಕಗಳನ್ನು ಮಾರಾಟ ಮಾಡಿದೆ. ಮೊದಲ ತ್ರೈಮಾಸಿಕದಿಂದ ನಾಲ್ಕನೇ ತ್ರೈಮಾಸಿಕದವರೆಗೆ ಮಾರಾಟದಲ್ಲಿ ಶೇಕಡಾವಾರು ಹೆಚ್ಚಳ ಎಷ್ಟು?",
+    "options_kn": [
+      "50%",
+      "60%",
+      "70%",
+      "75%"
+    ],
+    "explanation_kn": "ಹೆಚ್ಚಳ = 210 − 120 = 90. ಶೇಕಡಾವಾರು ಹೆಚ್ಚಳ = 90/120 × 100 = 75%.",
+    "correct_answer_kn": "75%"
+  },
+  {
+    "id": "DI_M_027",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "A college has 800 students. 45% are in Engineering, 30% are in Commerce, and the rest are in Arts. How many students are in Arts?",
+    "options": [
+      "160",
+      "180",
+      "200",
+      "220"
+    ],
+    "correct_answer": "200",
+    "explanation": "Arts percentage = 100 − 45 − 30 = 25%. Number of Arts students = 25% of 800 = 200.",
+    "question_hi": "एक कॉलेज में 800 विद्यार्थी हैं। उनमें से 45% इंजीनियरिंग, 30% कॉमर्स में हैं और बाकी कला संकाय में हैं। कला संकाय में कितने विद्यार्थी हैं?",
+    "options_hi": [
+      "160",
+      "180",
+      "200",
+      "220"
+    ],
+    "explanation_hi": "कला संकाय का प्रतिशत = 100 − 45 − 30 = 25%। कला संकाय के विद्यार्थी = 800 का 25% = 200।",
+    "correct_answer_hi": "200",
+    "question_kn": "ಒಂದು ಕಾಲೇಜಿನಲ್ಲಿ 800 ವಿದ್ಯಾರ್ಥಿಗಳಿದ್ದಾರೆ. ಅವರಲ್ಲಿ 45% ಎಂಜಿನಿಯರಿಂಗ್‌ನಲ್ಲಿ, 30% ವಾಣಿಜ್ಯ ವಿಭಾಗದಲ್ಲಿದ್ದಾರೆ ಮತ್ತು ಉಳಿದವರು ಕಲಾ ವಿಭಾಗದಲ್ಲಿದ್ದಾರೆ. ಕಲಾ ವಿಭಾಗದಲ್ಲಿ ಎಷ್ಟು ವಿದ್ಯಾರ್ಥಿಗಳಿದ್ದಾರೆ?",
+    "options_kn": [
+      "160",
+      "180",
+      "200",
+      "220"
+    ],
+    "explanation_kn": "ಕಲಾ ವಿಭಾಗದ ಶೇಕಡಾವಾರು = 100 − 45 − 30 = 25%. ಕಲಾ ವಿಭಾಗದ ವಿದ್ಯಾರ್ಥಿಗಳ ಸಂಖ್ಯೆ = 800 ರ 25% = 200.",
+    "correct_answer_kn": "200"
+  },
+  {
+    "id": "DI_M_028",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "The average monthly sales of a store for 5 months were 240 units. If the first four months' sales were 220, 250, 230 and 260 units, how many units were sold in the fifth month?",
+    "options": [
+      "230",
+      "240",
+      "250",
+      "260"
+    ],
+    "correct_answer": "240",
+    "explanation": "Total sales = 5 × 240 = 1200. First four months total = 960. Fifth month = 1200 − 960 = 240.",
+    "question_hi": "एक दुकान की 5 महीनों की औसत मासिक बिक्री 240 इकाइयाँ थी। यदि पहले चार महीनों की बिक्री 220, 250, 230 और 260 इकाइयाँ थी, तो पाँचवें महीने में कितनी इकाइयाँ बेची गईं?",
+    "options_hi": [
+      "230",
+      "240",
+      "250",
+      "260"
+    ],
+    "explanation_hi": "कुल बिक्री = 5 × 240 = 1200। पहले चार महीनों की कुल बिक्री = 960। पाँचवें महीने की बिक्री = 1200 − 960 = 240।",
+    "correct_answer_hi": "240",
+    "question_kn": "ಒಂದು ಅಂಗಡಿಯ 5 ತಿಂಗಳ ಸರಾಸರಿ ಮಾಸಿಕ ಮಾರಾಟ 240 ಘಟಕಗಳಾಗಿತ್ತು. ಮೊದಲ ನಾಲ್ಕು ತಿಂಗಳ ಮಾರಾಟ 220, 250, 230 ಮತ್ತು 260 ಘಟಕಗಳಾಗಿದ್ದರೆ, ಐದನೇ ತಿಂಗಳಲ್ಲಿ ಎಷ್ಟು ಘಟಕಗಳು ಮಾರಾಟವಾಗಿವೆ?",
+    "options_kn": [
+      "230",
+      "240",
+      "250",
+      "260"
+    ],
+    "explanation_kn": "ಒಟ್ಟು ಮಾರಾಟ = 5 × 240 = 1200. ಮೊದಲ ನಾಲ್ಕು ತಿಂಗಳ ಒಟ್ಟು ಮಾರಾಟ = 960. ಐದನೇ ತಿಂಗಳ ಮಾರಾಟ = 1200 − 960 = 240.",
+    "correct_answer_kn": "240"
+  },
+  {
+    "id": "DI_H_029",
+    "topic": "Data Interpretation",
+    "difficulty": "Hard",
+    "question": "A product's sales increased from 400 units to 500 units, then decreased by 20%, and finally increased by 10%. What were the final sales?",
+    "options": [
+      "420",
+      "430",
+      "440",
+      "450"
+    ],
+    "correct_answer": "440",
+    "explanation": "500 × 0.80 × 1.10 = 440 units.",
+    "question_hi": "किसी उत्पाद की बिक्री 400 इकाइयों से बढ़कर 500 इकाइयाँ हो गई। फिर उसमें 20% की कमी हुई और अंत में 10% की वृद्धि हुई। अंतिम बिक्री कितनी थी?",
+    "options_hi": [
+      "420",
+      "430",
+      "440",
+      "450"
+    ],
+    "explanation_hi": "500 × 0.80 × 1.10 = 440 इकाइयाँ।",
+    "correct_answer_hi": "440",
+    "question_kn": "ಒಂದು ಉತ್ಪನ್ನದ ಮಾರಾಟವು 400 ಘಟಕಗಳಿಂದ 500 ಘಟಕಗಳಿಗೆ ಹೆಚ್ಚಾಯಿತು. ನಂತರ 20% ಕಡಿಮೆಯಾಗಿ, ಕೊನೆಯಲ್ಲಿ 10% ಹೆಚ್ಚಾಯಿತು. ಅಂತಿಮ ಮಾರಾಟ ಎಷ್ಟು?",
+    "options_kn": [
+      "420",
+      "430",
+      "440",
+      "450"
+    ],
+    "explanation_kn": "500 × 0.80 × 1.10 = 440 ಘಟಕಗಳು.",
+    "correct_answer_kn": "440"
+  },
+  {
+    "id": "DI_H_030",
+    "topic": "Data Interpretation",
+    "difficulty": "Hard",
+    "question": "The average score of 40 students is 68. The average score of 25 students in Group A is 72. What is the average score of the remaining 15 students in Group B?",
+    "options": [
+      "60",
+      "61.33",
+      "62",
+      "63"
+    ],
+    "correct_answer": "61.33",
+    "explanation": "Total score = 40 × 68 = 2720. Group A total = 25 × 72 = 1800. Group B total = 920. Average = 920/15 = 61.333..., which rounds to 61.33.",
+    "question_hi": "40 विद्यार्थियों के औसत अंक 68 हैं। समूह A के 25 विद्यार्थियों के औसत अंक 72 हैं। शेष 15 विद्यार्थियों के समूह B के औसत अंक कितने हैं?",
+    "options_hi": [
+      "60",
+      "61.33",
+      "62",
+      "63"
+    ],
+    "explanation_hi": "कुल अंक = 40 × 68 = 2720। समूह A के कुल अंक = 25 × 72 = 1800। समूह B के कुल अंक = 920। औसत = 920/15 = 61.333..., जिसे 61.33 तक पूर्णांकित किया जाता है।",
+    "correct_answer_hi": "61.33",
+    "question_kn": "40 ವಿದ್ಯಾರ್ಥಿಗಳ ಸರಾಸರಿ ಅಂಕಗಳು 68. ಗುಂಪು A ಯ 25 ವಿದ್ಯಾರ್ಥಿಗಳ ಸರಾಸರಿ ಅಂಕಗಳು 72. ಉಳಿದ 15 ವಿದ್ಯಾರ್ಥಿಗಳಾದ ಗುಂಪು B ಯ ಸರಾಸರಿ ಅಂಕಗಳು ಎಷ್ಟು?",
+    "options_kn": [
+      "60",
+      "61.33",
+      "62",
+      "63"
+    ],
+    "explanation_kn": "ಒಟ್ಟು ಅಂಕಗಳು = 40 × 68 = 2720. ಗುಂಪು A ಯ ಒಟ್ಟು ಅಂಕಗಳು = 25 × 72 = 1800. ಗುಂಪು B ಯ ಒಟ್ಟು ಅಂಕಗಳು = 920. ಸರಾಸರಿ = 920/15 = 61.333..., ಇದನ್ನು 61.33 ಎಂದು ಪೂರ್ಣಗೊಳಿಸಲಾಗುತ್ತದೆ.",
+    "correct_answer_kn": "61.33"
+  },
+  {
+    "id": "OS_M_031",
+    "topic": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "A system has 4 frames and uses FIFO page replacement. The page reference string is 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. How many page faults occur?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "correct_answer": "10",
+    "explanation": "Simulating FIFO gives faults on references 1, 2, 3, 4, 5, 1, 2, 3, 4 and 5, for a total of 10 page faults.",
+    "question_hi": "एक सिस्टम में 4 फ्रेम हैं और FIFO पेज रिप्लेसमेंट का उपयोग किया जाता है। पेज रेफरेंस स्ट्रिंग 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 है। कुल कितने पेज फॉल्ट होंगे?",
+    "options_hi": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "explanation_hi": "FIFO का अनुकरण करने पर 1, 2, 3, 4, 5, 1, 2, 3, 4 और 5 के संदर्भों पर पेज फॉल्ट होते हैं। कुल 10 पेज फॉल्ट होते हैं।",
+    "correct_answer_hi": "10",
+    "question_kn": "ಒಂದು ಸಿಸ್ಟಮ್‌ನಲ್ಲಿ 4 ಫ್ರೇಮ್‌ಗಳಿದ್ದು FIFO ಪೇಜ್ ರಿಪ್ಲೇಸ್‌ಮೆಂಟ್ ಬಳಸಲಾಗುತ್ತದೆ. ಪೇಜ್ ರೆಫರೆನ್ಸ್ ಸರಣಿ 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 ಆಗಿದೆ. ಒಟ್ಟು ಎಷ್ಟು ಪೇಜ್ ಫಾಲ್ಟ್‌ಗಳು ಸಂಭವಿಸುತ್ತವೆ?",
+    "options_kn": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "explanation_kn": "FIFO ವಿಧಾನವನ್ನು ಅನುಕರಿಸಿದಾಗ 1, 2, 3, 4, 5, 1, 2, 3, 4 ಮತ್ತು 5 ಉಲ್ಲೇಖಗಳಲ್ಲಿ ಪೇಜ್ ಫಾಲ್ಟ್‌ಗಳು ಸಂಭವಿಸುತ್ತವೆ. ಒಟ್ಟು 10 ಪೇಜ್ ಫಾಲ್ಟ್‌ಗಳು.",
+    "correct_answer_kn": "10"
+  },
+  {
+    "id": "OS_M_032",
+    "topic": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "Which condition is necessary for a deadlock to occur?",
+    "options": [
+      "A process must always be preempted.",
+      "At least one resource must be sharable.",
+      "Circular wait must exist.",
+      "All resources must be released before execution."
+    ],
+    "correct_answer": "Circular wait must exist.",
+    "explanation": "Circular wait is one of the four necessary Coffman conditions for deadlock, along with mutual exclusion, hold and wait, and no preemption.",
+    "question_hi": "डेडलॉक होने के लिए कौन-सी स्थिति आवश्यक है?",
+    "options_hi": [
+      "किसी प्रक्रिया को हमेशा प्रीएम्प्ट किया जाना चाहिए।",
+      "कम से कम एक संसाधन साझा करने योग्य होना चाहिए।",
+      "चक्रीय प्रतीक्षा मौजूद होनी चाहिए।",
+      "निष्पादन से पहले सभी संसाधन जारी किए जाने चाहिए।"
+    ],
+    "explanation_hi": "चक्रीय प्रतीक्षा डेडलॉक की चार आवश्यक कॉफमैन स्थितियों में से एक है। अन्य स्थितियाँ हैं: पारस्परिक बहिष्करण, होल्ड एंड वेट और नो प्रीएम्प्शन।",
+    "correct_answer_hi": "चक्रीय प्रतीक्षा मौजूद होनी चाहिए।",
+    "question_kn": "ಡೆಡ್‌ಲಾಕ್ ಸಂಭವಿಸಲು ಯಾವ ಪರಿಸ್ಥಿತಿ ಅಗತ್ಯವಾಗಿದೆ?",
+    "options_kn": [
+      "ಒಂದು ಪ್ರಕ್ರಿಯೆಯನ್ನು ಯಾವಾಗಲೂ ಪ್ರೀಎಂಪ್ಟ್ ಮಾಡಬೇಕು.",
+      "ಕನಿಷ್ಠ ಒಂದು ಸಂಪನ್ಮೂಲವನ್ನು ಹಂಚಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗಬೇಕು.",
+      "ಚಕ್ರಾಕಾರದ ಕಾಯುವಿಕೆ ಇರಬೇಕು.",
+      "ಕಾರ್ಯಗತಗೊಳಿಸುವ ಮೊದಲು ಎಲ್ಲಾ ಸಂಪನ್ಮೂಲಗಳನ್ನು ಬಿಡುಗಡೆ ಮಾಡಬೇಕು."
+    ],
+    "explanation_kn": "ಚಕ್ರಾಕಾರದ ಕಾಯುವಿಕೆ ಡೆಡ್‌ಲಾಕ್‌ಗೆ ಅಗತ್ಯವಾದ ನಾಲ್ಕು Coffman ಪರಿಸ್ಥಿತಿಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ. ಇತರವುಗಳು ಪರಸ್ಪರ ಹೊರಗಿಡುವಿಕೆ, ಹಿಡಿತ ಮತ್ತು ಕಾಯುವಿಕೆ ಹಾಗೂ ಪ್ರೀಎಂಪ್ಷನ್ ಇಲ್ಲದಿರುವುದು.",
+    "correct_answer_kn": "ಚಕ್ರಾಕಾರದ ಕಾಯುವಿಕೆ ಇರಬೇಕು."
+  },
+  {
+    "id": "OS_H_033",
+    "topic": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "Three processes arrive at time 0 with CPU burst times P1 = 6, P2 = 2 and P3 = 4. Using non-preemptive SJF scheduling, what is the average waiting time?",
+    "options": [
+      "2.67 units",
+      "3.33 units",
+      "4.00 units",
+      "4.67 units"
+    ],
+    "correct_answer": "2.67 units",
+    "explanation": "SJF order is P2, P3, P1. Waiting times are 0, 2 and 6. Average waiting time = (0 + 2 + 6)/3 = 8/3 = 2.67 units.",
+    "question_hi": "तीन प्रक्रियाएँ समय 0 पर आती हैं। उनके CPU बर्स्ट समय P1 = 6, P2 = 2 और P3 = 4 हैं। Non-preemptive SJF शेड्यूलिंग का उपयोग करने पर औसत प्रतीक्षा समय कितना होगा?",
+    "options_hi": [
+      "2.67 इकाइयाँ",
+      "3.33 इकाइयाँ",
+      "4.00 इकाइयाँ",
+      "4.67 इकाइयाँ"
+    ],
+    "explanation_hi": "SJF क्रम P2, P3, P1 होगा। प्रतीक्षा समय 0, 2 और 6 हैं। औसत प्रतीक्षा समय = (0 + 2 + 6)/3 = 8/3 = 2.67 इकाइयाँ।",
+    "correct_answer_hi": "2.67 इकाइयाँ",
+    "question_kn": "ಮೂರು ಪ್ರಕ್ರಿಯೆಗಳು ಸಮಯ 0 ರಲ್ಲಿ ಬರುತ್ತವೆ. ಅವುಗಳ CPU ಬರ್ಸ್ಟ್ ಸಮಯಗಳು P1 = 6, P2 = 2 ಮತ್ತು P3 = 4. Non-preemptive SJF ಶೆಡ್ಯೂಲಿಂಗ್ ಬಳಸಿದಾಗ ಸರಾಸರಿ ಕಾಯುವ ಸಮಯ ಎಷ್ಟು?",
+    "options_kn": [
+      "2.67 ಘಟಕಗಳು",
+      "3.33 ಘಟಕಗಳು",
+      "4.00 ಘಟಕಗಳು",
+      "4.67 ಘಟಕಗಳು"
+    ],
+    "explanation_kn": "SJF ಕ್ರಮ P2, P3, P1 ಆಗಿರುತ್ತದೆ. ಕಾಯುವ ಸಮಯಗಳು 0, 2 ಮತ್ತು 6. ಸರಾಸರಿ ಕಾಯುವ ಸಮಯ = (0 + 2 + 6)/3 = 8/3 = 2.67 ಘಟಕಗಳು.",
+    "correct_answer_kn": "2.67 ಘಟಕಗಳು"
+  },
+  {
+    "id": "OS_H_034",
+    "topic": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "In a system using paging, the page size is 1 KB. What is the page number and offset for logical address 2500, assuming addresses start at 0?",
+    "options": [
+      "Page 2, offset 452",
+      "Page 2, offset 476",
+      "Page 3, offset 452",
+      "Page 3, offset 476"
+    ],
+    "correct_answer": "Page 2, offset 452",
+    "explanation": "1 KB = 1024 bytes. Page number = floor(2500/1024) = 2. Offset = 2500 − 2 × 1024 = 452.",
+    "question_hi": "पेजिंग का उपयोग करने वाले सिस्टम में पेज का आकार 1 KB है। यदि लॉजिकल एड्रेस 2500 है और एड्रेस 0 से शुरू होते हैं, तो पेज नंबर और ऑफसेट क्या होंगे?",
+    "options_hi": [
+      "पेज 2, ऑफसेट 452",
+      "पेज 2, ऑफसेट 476",
+      "पेज 3, ऑफसेट 452",
+      "पेज 3, ऑफसेट 476"
+    ],
+    "explanation_hi": "1 KB = 1024 बाइट। पेज नंबर = floor(2500/1024) = 2। ऑफसेट = 2500 − 2 × 1024 = 452।",
+    "correct_answer_hi": "पेज 2, ऑफसेट 452",
+    "question_kn": "ಪೇಜಿಂಗ್ ಬಳಸುವ ಸಿಸ್ಟಮ್‌ನಲ್ಲಿ ಪೇಜ್ ಗಾತ್ರ 1 KB ಆಗಿದೆ. ಲಾಜಿಕಲ್ ಅಡ್ರೆಸ್ 2500 ಆಗಿದ್ದು, ಅಡ್ರೆಸ್‌ಗಳು 0 ರಿಂದ ಪ್ರಾರಂಭವಾಗುತ್ತವೆ ಎಂದು ಪರಿಗಣಿಸಿದರೆ, ಪೇಜ್ ಸಂಖ್ಯೆ ಮತ್ತು ಆಫ್‌ಸೆಟ್ ಎಷ್ಟು?",
+    "options_kn": [
+      "ಪೇಜ್ 2, ಆಫ್‌ಸೆಟ್ 452",
+      "ಪೇಜ್ 2, ಆಫ್‌ಸೆಟ್ 476",
+      "ಪೇಜ್ 3, ಆಫ್‌ಸೆಟ್ 452",
+      "ಪೇಜ್ 3, ಆಫ್‌ಸೆಟ್ 476"
+    ],
+    "explanation_kn": "1 KB = 1024 ಬೈಟ್‌ಗಳು. ಪೇಜ್ ಸಂಖ್ಯೆ = floor(2500/1024) = 2. ಆಫ್‌ಸೆಟ್ = 2500 − 2 × 1024 = 452.",
+    "correct_answer_kn": "ಪೇಜ್ 2, ಆಫ್‌ಸೆಟ್ 452"
+  },
+  {
+    "id": "DBMS_M_035",
+    "topic": "DBMS",
+    "difficulty": "Medium",
+    "question": "Which normal form specifically eliminates transitive dependencies of non-key attributes on a candidate key?",
+    "options": [
+      "1NF",
+      "2NF",
+      "3NF",
+      "BCNF"
+    ],
+    "correct_answer": "3NF",
+    "explanation": "Third Normal Form eliminates transitive dependencies of non-key attributes on candidate keys.",
+    "question_hi": "कौन-सा नॉर्मल फॉर्म उम्मीदवार कुंजी पर गैर-कुंजी विशेषताओं की ट्रांज़िटिव निर्भरता को समाप्त करता है?",
+    "options_hi": [
+      "1NF",
+      "2NF",
+      "3NF",
+      "BCNF"
+    ],
+    "explanation_hi": "Third Normal Form उम्मीदवार कुंजियों पर गैर-कुंजी विशेषताओं की ट्रांज़िटिव निर्भरता को समाप्त करता है।",
+    "correct_answer_hi": "3NF",
+    "question_kn": "ಕ್ಯಾಂಡಿಡೇಟ್ ಕೀ ಮೇಲೆ ಕೀ ಅಲ್ಲದ ಗುಣಲಕ್ಷಣಗಳ ಟ್ರಾನ್ಸಿಟಿವ್ ಅವಲಂಬನೆಯನ್ನು ಯಾವ ನಾರ್ಮಲ್ ಫಾರ್ಮ್ ತೆಗೆದುಹಾಕುತ್ತದೆ?",
+    "options_kn": [
+      "1NF",
+      "2NF",
+      "3NF",
+      "BCNF"
+    ],
+    "explanation_kn": "Third Normal Form ಕ್ಯಾಂಡಿಡೇಟ್ ಕೀಗಳ ಮೇಲೆ ಕೀ ಅಲ್ಲದ ಗುಣಲಕ್ಷಣಗಳ ಟ್ರಾನ್ಸಿಟಿವ್ ಅವಲಂಬನೆಯನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ.",
+    "correct_answer_kn": "3NF"
+  },
+  {
+    "id": "DBMS_M_036",
+    "topic": "DBMS",
+    "difficulty": "Medium",
+    "question": "A table Employee has columns EmployeeID, Name and DepartmentID. Which SQL query returns the number of employees in each department, including only departments having more than 5 employees?",
+    "options": [
+      "SELECT DepartmentID, COUNT(*) FROM Employee GROUP BY DepartmentID HAVING COUNT(*) > 5;",
+      "SELECT DepartmentID, COUNT(*) FROM Employee WHERE COUNT(*) > 5 GROUP BY DepartmentID;",
+      "SELECT DepartmentID, COUNT(*) FROM Employee GROUP BY COUNT(*) > 5;",
+      "SELECT DepartmentID FROM Employee HAVING COUNT(*) > 5;"
+    ],
+    "correct_answer": "SELECT DepartmentID, COUNT(*) FROM Employee GROUP BY DepartmentID HAVING COUNT(*) > 5;",
+    "explanation": "GROUP BY forms groups by department, and HAVING filters groups based on their aggregate count.",
+    "question_hi": "Employee नामक तालिका में EmployeeID, Name और DepartmentID कॉलम हैं। कौन-सी SQL क्वेरी प्रत्येक विभाग में कर्मचारियों की संख्या दिखाती है और केवल उन विभागों को शामिल करती है जिनमें 5 से अधिक कर्मचारी हैं?",
+    "options_hi": [
+      "SELECT DepartmentID, COUNT(*) FROM Employee GROUP BY DepartmentID HAVING COUNT(*) > 5;",
+      "SELECT DepartmentID, COUNT(*) FROM Employee WHERE COUNT(*) > 5 GROUP BY DepartmentID;",
+      "SELECT DepartmentID, COUNT(*) FROM Employee GROUP BY COUNT(*) > 5;",
+      "SELECT DepartmentID FROM Employee HAVING COUNT(*) > 5;"
+    ],
+    "explanation_hi": "GROUP BY विभाग के अनुसार समूह बनाता है और HAVING कुल गणना के आधार पर उन समूहों को फ़िल्टर करता है।",
+    "correct_answer_hi": "SELECT DepartmentID, COUNT(*) FROM Employee GROUP BY DepartmentID HAVING COUNT(*) > 5;",
+    "question_kn": "Employee ಎಂಬ ಟೇಬಲ್‌ನಲ್ಲಿ EmployeeID, Name ಮತ್ತು DepartmentID ಕಾಲಮ್‌ಗಳಿವೆ. ಪ್ರತಿ ವಿಭಾಗದಲ್ಲಿನ ಉದ್ಯೋಗಿಗಳ ಸಂಖ್ಯೆಯನ್ನು ತೋರಿಸಿ, 5 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಉದ್ಯೋಗಿಗಳಿರುವ ವಿಭಾಗಗಳನ್ನು ಮಾತ್ರ ಒಳಗೊಂಡಿರುವ SQL ಕ್ವೆರಿ ಯಾವುದು?",
+    "options_kn": [
+      "SELECT DepartmentID, COUNT(*) FROM Employee GROUP BY DepartmentID HAVING COUNT(*) > 5;",
+      "SELECT DepartmentID, COUNT(*) FROM Employee WHERE COUNT(*) > 5 GROUP BY DepartmentID;",
+      "SELECT DepartmentID, COUNT(*) FROM Employee GROUP BY COUNT(*) > 5;",
+      "SELECT DepartmentID FROM Employee HAVING COUNT(*) > 5;"
+    ],
+    "explanation_kn": "GROUP BY ವಿಭಾಗದ ಆಧಾರದ ಮೇಲೆ ಗುಂಪುಗಳನ್ನು ರಚಿಸುತ್ತದೆ ಮತ್ತು HAVING ಒಟ್ಟು ಎಣಿಕೆಯ ಆಧಾರದ ಮೇಲೆ ಗುಂಪುಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡುತ್ತದೆ.",
+    "correct_answer_kn": "SELECT DepartmentID, COUNT(*) FROM Employee GROUP BY DepartmentID HAVING COUNT(*) > 5;"
+  },
+  {
+    "id": "DBMS_H_037",
+    "topic": "DBMS",
+    "difficulty": "Hard",
+    "question": "Which ACID property ensures that a transaction's changes are permanent once the transaction commits?",
+    "options": [
+      "Atomicity",
+      "Consistency",
+      "Isolation",
+      "Durability"
+    ],
+    "correct_answer": "Durability",
+    "explanation": "Durability guarantees that committed changes persist even after a system failure.",
+    "question_hi": "कौन-सा ACID गुण यह सुनिश्चित करता है कि किसी ट्रांज़ैक्शन के कमिट होने के बाद उसके बदलाव स्थायी रहें?",
+    "options_hi": [
+      "Atomicity",
+      "Consistency",
+      "Isolation",
+      "Durability"
+    ],
+    "explanation_hi": "Durability यह सुनिश्चित करता है कि सिस्टम विफल होने के बाद भी कमिट किए गए बदलाव सुरक्षित रहें।",
+    "correct_answer_hi": "Durability",
+    "question_kn": "ಟ್ರಾನ್ಸಾಕ್ಷನ್ ಕಮಿಟ್ ಆದ ನಂತರ ಅದರ ಬದಲಾವಣೆಗಳು ಶಾಶ್ವತವಾಗಿರುವುದನ್ನು ಯಾವ ACID ಗುಣಲಕ್ಷಣ ಖಚಿತಪಡಿಸುತ್ತದೆ?",
+    "options_kn": [
+      "Atomicity",
+      "Consistency",
+      "Isolation",
+      "Durability"
+    ],
+    "explanation_kn": "Durability ಗುಣಲಕ್ಷಣವು ಸಿಸ್ಟಮ್ ವೈಫಲ್ಯ ಸಂಭವಿಸಿದರೂ ಕಮಿಟ್ ಮಾಡಿದ ಬದಲಾವಣೆಗಳು ಉಳಿಯುವುದನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ.",
+    "correct_answer_kn": "Durability"
+  },
+  {
+    "id": "DBMS_H_038",
+    "topic": "DBMS",
+    "difficulty": "Hard",
+    "question": "A relation R(A, B, C) has functional dependencies A → B and B → C. Which statement is necessarily true?",
+    "options": [
+      "A → C",
+      "C → A",
+      "B → A",
+      "C → B"
+    ],
+    "correct_answer": "A → C",
+    "explanation": "By transitivity of functional dependencies, A → B and B → C imply A → C.",
+    "question_hi": "एक रिलेशन R(A, B, C) में फंक्शनल डिपेंडेंसी A → B और B → C हैं। कौन-सा कथन निश्चित रूप से सही है?",
+    "options_hi": [
+      "A → C",
+      "C → A",
+      "B → A",
+      "C → B"
+    ],
+    "explanation_hi": "फंक्शनल डिपेंडेंसी के ट्रांज़िटिव नियम के अनुसार, A → B और B → C से A → C निष्कर्ष निकलता है।",
+    "correct_answer_hi": "A → C",
+    "question_kn": "R(A, B, C) ಎಂಬ ರಿಲೇಶನ್‌ನಲ್ಲಿ A → B ಮತ್ತು B → C ಎಂಬ ಫಂಕ್ಷನಲ್ ಡಿಪೆಂಡೆನ್ಸಿಗಳಿವೆ. ಯಾವ ಹೇಳಿಕೆ ಖಚಿತವಾಗಿ ಸರಿಯಾಗಿದೆ?",
+    "options_kn": [
+      "A → C",
+      "C → A",
+      "B → A",
+      "C → B"
+    ],
+    "explanation_kn": "ಫಂಕ್ಷನಲ್ ಡಿಪೆಂಡೆನ್ಸಿಯ ಟ್ರಾನ್ಸಿಟಿವಿಟಿ ನಿಯಮದ ಪ್ರಕಾರ, A → B ಮತ್ತು B → C ಇಂದ A → C ಎಂದು ನಿರ್ಧರಿಸಬಹುದು.",
+    "correct_answer_kn": "A → C"
+  },
+  {
+    "id": "CN_M_039",
+    "topic": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "Which transport-layer protocol provides reliable, connection-oriented data delivery?",
+    "options": [
+      "IP",
+      "UDP",
+      "TCP",
+      "ICMP"
+    ],
+    "correct_answer": "TCP",
+    "explanation": "TCP provides connection-oriented communication with reliability mechanisms such as acknowledgements, sequencing and retransmission.",
+    "question_hi": "कौन-सा ट्रांसपोर्ट-लेयर प्रोटोकॉल विश्वसनीय और कनेक्शन-आधारित डेटा डिलीवरी प्रदान करता है?",
+    "options_hi": [
+      "IP",
+      "UDP",
+      "TCP",
+      "ICMP"
+    ],
+    "explanation_hi": "TCP acknowledgements, sequencing और retransmission जैसी विश्वसनीयता सुविधाओं के साथ कनेक्शन-आधारित संचार प्रदान करता है।",
+    "correct_answer_hi": "TCP",
+    "question_kn": "ಯಾವ ಟ್ರಾನ್ಸ್‌ಪೋರ್ಟ್ ಲೇಯರ್ ಪ್ರೋಟೋಕಾಲ್ ವಿಶ್ವಾಸಾರ್ಹ ಮತ್ತು ಸಂಪರ್ಕ ಆಧಾರಿತ ಡೇಟಾ ವಿತರಣೆಯನ್ನು ಒದಗಿಸುತ್ತದೆ?",
+    "options_kn": [
+      "IP",
+      "UDP",
+      "TCP",
+      "ICMP"
+    ],
+    "explanation_kn": "TCP acknowledgements, sequencing ಮತ್ತು retransmission ನಂತಹ ವಿಶ್ವಾಸಾರ್ಹತಾ ವಿಧಾನಗಳೊಂದಿಗೆ ಸಂಪರ್ಕ ಆಧಾರಿತ ಸಂವಹನವನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "correct_answer_kn": "TCP"
+  },
+  {
+    "id": "CN_M_040",
+    "topic": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "How many usable host addresses are available in an IPv4 subnet with prefix length /27, assuming conventional IPv4 subnetting?",
+    "options": [
+      "16",
+      "30",
+      "32",
+      "62"
+    ],
+    "correct_answer": "30",
+    "explanation": "A /27 subnet has 32 total addresses. Subtract the network and broadcast addresses, leaving 30 usable host addresses.",
+    "question_hi": "पारंपरिक IPv4 सबनेटिंग के अनुसार, /27 प्रीफ़िक्स लंबाई वाले IPv4 सबनेट में कितने उपयोग योग्य होस्ट एड्रेस उपलब्ध होते हैं?",
+    "options_hi": [
+      "16",
+      "30",
+      "32",
+      "62"
+    ],
+    "explanation_hi": "/27 सबनेट में कुल 32 एड्रेस होते हैं। नेटवर्क और ब्रॉडकास्ट एड्रेस घटाने पर 30 उपयोग योग्य होस्ट एड्रेस बचते हैं।",
+    "correct_answer_hi": "30",
+    "question_kn": "ಸಾಂಪ್ರದಾಯಿಕ IPv4 ಸಬ್‌ನೆಟಿಂಗ್ ಪ್ರಕಾರ, /27 ಪ್ರಿಫಿಕ್ಸ್ ಉದ್ದವಿರುವ IPv4 ಸಬ್‌ನೆಟ್‌ನಲ್ಲಿ ಎಷ್ಟು ಬಳಸಬಹುದಾದ ಹೋಸ್ಟ್ ವಿಳಾಸಗಳು ಲಭ್ಯವಿರುತ್ತವೆ?",
+    "options_kn": [
+      "16",
+      "30",
+      "32",
+      "62"
+    ],
+    "explanation_kn": "/27 ಸಬ್‌ನೆಟ್‌ನಲ್ಲಿ ಒಟ್ಟು 32 ವಿಳಾಸಗಳಿರುತ್ತವೆ. ನೆಟ್‌ವರ್ಕ್ ಮತ್ತು ಬ್ರಾಡ್‌ಕಾಸ್ಟ್ ವಿಳಾಸಗಳನ್ನು ತೆಗೆದ ನಂತರ 30 ಬಳಸಬಹುದಾದ ಹೋಸ್ಟ್ ವಿಳಾಸಗಳು ಉಳಿಯುತ್ತವೆ.",
+    "correct_answer_kn": "30"
+  }
+]

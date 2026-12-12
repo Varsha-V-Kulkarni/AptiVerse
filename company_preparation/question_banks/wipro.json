@@ -1,0 +1,2003 @@
+[
+  {
+    "id": "WIPRO_APT_001",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentages",
+    "subtopic": "Percentages",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "What is 100% of 75?",
+    "options": [
+      "25",
+      "50",
+      "75",
+      "100"
+    ],
+    "correct_answer": "75",
+    "explanation": "100% represents the entire quantity.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "percentages"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_002",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Percentages",
+    "subtopic": "Percentages",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "Express 0.25 as a percentage.",
+    "options": [
+      "2.5%",
+      "25%",
+      "50%",
+      "75%"
+    ],
+    "correct_answer": "25%",
+    "explanation": "0.25 × 100 = 25%.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "percentages"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_003",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "subtopic": "Time and Work",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "A can complete a work in 10 days. How much work does A complete in one day?",
+    "options": [
+      "1/5",
+      "1/10",
+      "1/2",
+      "1/20"
+    ],
+    "correct_answer": "1/10",
+    "explanation": "One-day work = 1/total days = 1/10.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "time_and_work"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_004",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "subtopic": "Time and Work",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "A can complete a work in 5 days. How many days will A take to complete half the work?",
+    "options": [
+      "2",
+      "2.5",
+      "3",
+      "4"
+    ],
+    "correct_answer": "2.5",
+    "explanation": "Half of the work takes 5 × 1/2 = 2.5 days.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "time_and_work"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_005",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "subtopic": "Time and Work",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "A completes a work in 20 days. What fraction of the work is completed in 5 days?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1/5"
+    ],
+    "correct_answer": "1/4",
+    "explanation": "5/20 = 1/4 of the work.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "time_and_work"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_006",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "subtopic": "Time and Work",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "A can complete a work in 8 days. Find A's one-day work.",
+    "options": [
+      "1/4",
+      "1/6",
+      "1/8",
+      "1/10"
+    ],
+    "correct_answer": "1/8",
+    "explanation": "One-day work = 1/8.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "time_and_work"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_007",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Verbal Ability",
+    "topic": "Verbal Ability",
+    "subtopic": "Verbal Ability",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "Choose the synonym of RELUCTANT.",
+    "options": [
+      "Willing",
+      "Unwilling",
+      "Excited",
+      "Confident"
+    ],
+    "correct_answer": "Unwilling",
+    "explanation": "Reluctant means hesitant or unwilling to do something.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "verbal_ability"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_008",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Verbal Ability",
+    "topic": "Verbal Ability",
+    "subtopic": "Verbal Ability",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "Identify the correctly punctuated sentence.",
+    "options": [
+      "Lets eat, Grandma.",
+      "Let's eat Grandma.",
+      "Let's eat, Grandma.",
+      "Lets eat Grandma."
+    ],
+    "correct_answer": "Let's eat, Grandma.",
+    "explanation": "The apostrophe indicates 'let us', and the comma addresses Grandma.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "verbal_ability"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_009",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Verbal Ability",
+    "topic": "Verbal Ability",
+    "subtopic": "Verbal Ability",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "Choose the correct indirect speech: He said, 'I am tired.'",
+    "options": [
+      "He said that I am tired.",
+      "He said that he was tired.",
+      "He says that he tired.",
+      "He said he is tiring."
+    ],
+    "correct_answer": "He said that he was tired.",
+    "explanation": "In reported speech, present tense changes to past tense when the reporting verb is in the past.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "verbal_ability"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_010",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Verbal Ability",
+    "topic": "Verbal Ability",
+    "subtopic": "Verbal Ability",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "Choose the correct word: The medicine had a positive ___ on the patient.",
+    "options": [
+      "Affect",
+      "Effect",
+      "Except",
+      "Accept"
+    ],
+    "correct_answer": "Effect",
+    "explanation": "'Effect' is a noun meaning result or consequence.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "verbal_ability"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_011",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Verbal Ability",
+    "topic": "Verbal Ability",
+    "subtopic": "Verbal Ability",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "Identify the adjective: She wore a beautiful dress.",
+    "options": [
+      "She",
+      "Wore",
+      "Beautiful",
+      "Dress"
+    ],
+    "correct_answer": "Beautiful",
+    "explanation": "Beautiful describes the noun dress.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "verbal_ability"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_012",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "subtopic": "Data Interpretation",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "A shop's sales for four months are January ₹20,000, February ₹25,000, March ₹30,000 and April ₹35,000. Find the average monthly sales.",
+    "options": [
+      "₹25,000",
+      "₹27,500",
+      "₹30,000",
+      "₹32,500"
+    ],
+    "correct_answer": "₹27,500",
+    "explanation": "Average = (20,000 + 25,000 + 30,000 + 35,000)/4 = ₹27,500.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "data_interpretation"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_013",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "subtopic": "Data Interpretation",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "A company's sales were ₹40,000 in January and ₹60,000 in February. Find the percentage increase.",
+    "options": [
+      "25%",
+      "40%",
+      "50%",
+      "60%"
+    ],
+    "correct_answer": "50%",
+    "explanation": "Increase = 20,000. Percentage increase = 20,000/40,000 × 100 = 50%.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "data_interpretation"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_014",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "subtopic": "Data Interpretation",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "A school has 120 students. 40% are girls. How many boys are there?",
+    "options": [
+      "48",
+      "60",
+      "72",
+      "80"
+    ],
+    "correct_answer": "72",
+    "explanation": "Girls = 48. Boys = 120 - 48 = 72.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "data_interpretation"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_015",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "subtopic": "Data Interpretation",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "A company produces 500 products. 10% are defective. How many products are good?",
+    "options": [
+      "400",
+      "425",
+      "450",
+      "475"
+    ],
+    "correct_answer": "450",
+    "explanation": "Defective products = 50. Good products = 500 - 50 = 450.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "data_interpretation"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_016",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "subtopic": "Data Interpretation",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "The number of books sold in three months is January 100, February 150 and March 200. What is the ratio of January sales to March sales?",
+    "options": [
+      "1:2",
+      "2:3",
+      "3:4",
+      "1:3"
+    ],
+    "correct_answer": "1:2",
+    "explanation": "Ratio = 100:200 = 1:2.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "data_interpretation"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_017",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "subtopic": "Data Interpretation",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "A company has 400 employees. 25% work in HR, 35% in IT and the remaining in Sales. How many work in Sales?",
+    "options": [
+      "120",
+      "140",
+      "160",
+      "180"
+    ],
+    "correct_answer": "160",
+    "explanation": "HR + IT = 60%. Sales = 40% of 400 = 160.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "data_interpretation"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_018",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "subtopic": "Data Interpretation",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "A shop sells 80 products on Monday and 120 on Tuesday. Find the average daily sales.",
+    "options": [
+      "90",
+      "100",
+      "110",
+      "120"
+    ],
+    "correct_answer": "100",
+    "explanation": "Average = (80 + 120)/2 = 100.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "data_interpretation"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_019",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "subtopic": "Data Interpretation",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "A student scores 75, 85, 90 and 70 in four subjects. Find the average score.",
+    "options": [
+      "75",
+      "80",
+      "85",
+      "90"
+    ],
+    "correct_answer": "80",
+    "explanation": "Average = (75 + 85 + 90 + 70)/4 = 80.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "data_interpretation"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_020",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "subtopic": "Data Interpretation",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "A factory produces 800 units in January and 1000 in February. Find the ratio of February production to January production.",
+    "options": [
+      "4:5",
+      "5:4",
+      "2:3",
+      "3:2"
+    ],
+    "correct_answer": "5:4",
+    "explanation": "Ratio = 1000:800 = 5:4.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "data_interpretation"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_021",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "subtopic": "Data Interpretation",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "A family's monthly income is ₹50,000. They spend 30% on rent, 20% on food and 10% on transport. How much remains?",
+    "options": [
+      "₹15,000",
+      "₹20,000",
+      "₹25,000",
+      "₹30,000"
+    ],
+    "correct_answer": "₹20,000",
+    "explanation": "Total expenditure = 60%. Remaining = 40% of 50,000 = ₹20,000.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "data_interpretation"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_022",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "subtopic": "Time and Work",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "24 workers complete a task in 15 days working 8 hours daily. How many days will 20 workers take if they work 9 hours daily?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "18"
+    ],
+    "correct_answer": "16",
+    "explanation": "Required days = (24 × 15 × 8)/(20 × 9) = 16.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "time_and_work"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_023",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "subtopic": "Time and Work",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "A is 50% more efficient than B. If B takes 30 days to complete a job, how many days will A take?",
+    "options": [
+      "15",
+      "18",
+      "20",
+      "25"
+    ],
+    "correct_answer": "20",
+    "explanation": "A's efficiency = 1.5 times B's. Time = 30/1.5 = 20 days.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "time_and_work"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_024",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Logical Reasoning",
+    "topic": "Logical Reasoning",
+    "subtopic": "Logical Reasoning",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "Find the next number: 1, 2, 6, 24, 120, ?",
+    "options": [
+      "240",
+      "360",
+      "720",
+      "840"
+    ],
+    "correct_answer": "720",
+    "explanation": "The sequence follows factorials: 1!, 2!, 3!, 4!, 5!, 6!.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "logical_reasoning"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_025",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Logical Reasoning",
+    "topic": "Logical Reasoning",
+    "subtopic": "Logical Reasoning",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "If TABLE is coded as UBCMF, how is CHAIR coded?",
+    "options": [
+      "DIBJS",
+      "DIBIR",
+      "DHBJS",
+      "DIBKS"
+    ],
+    "correct_answer": "DIBJS",
+    "explanation": "Each letter is replaced by the next letter in the alphabet.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "logical_reasoning"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_026",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Logical Reasoning",
+    "topic": "Logical Reasoning",
+    "subtopic": "Logical Reasoning",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "A person walks 10 km North, 6 km East, 10 km South and 2 km West. How far is the person from the starting point?",
+    "options": [
+      "2 km",
+      "4 km",
+      "6 km",
+      "8 km"
+    ],
+    "correct_answer": "4 km",
+    "explanation": "North and South cancel. Net eastward movement = 6 - 2 = 4 km.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "logical_reasoning"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_027",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Logical Reasoning",
+    "topic": "Logical Reasoning",
+    "subtopic": "Logical Reasoning",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "Five people P, Q, R, S and T sit in a row. P is immediately left of Q, R is immediately right of Q, and S is at the left end. Who sits in the middle?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "T"
+    ],
+    "correct_answer": "Q",
+    "explanation": "The consecutive arrangement is S, P, Q, R, T. Q is in the middle.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "logical_reasoning"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_028",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Logical Reasoning",
+    "topic": "Logical Reasoning",
+    "subtopic": "Logical Reasoning",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "Find the missing number: 4, 9, 19, 39, 79, ?",
+    "options": [
+      "149",
+      "159",
+      "169",
+      "179"
+    ],
+    "correct_answer": "159",
+    "explanation": "Each number is multiplied by 2 and then 1 is added.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "logical_reasoning"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_029",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Logical Reasoning",
+    "topic": "Logical Reasoning",
+    "subtopic": "Logical Reasoning",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "Statements: All engineers are graduates. Some graduates are teachers. Which conclusion definitely follows?",
+    "options": [
+      "All engineers are teachers",
+      "Some teachers are engineers",
+      "All engineers are graduates",
+      "No graduates are engineers"
+    ],
+    "correct_answer": "All engineers are graduates",
+    "explanation": "Only the first statement is directly guaranteed.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "logical_reasoning"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_APT_030",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "aptitude",
+    "section": "Logical Reasoning",
+    "topic": "Logical Reasoning",
+    "subtopic": "Logical Reasoning",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "In a class, A ranks 12th from the top and 18th from the bottom. How many students are there?",
+    "options": [
+      "28",
+      "29",
+      "30",
+      "31"
+    ],
+    "correct_answer": "29",
+    "explanation": "Total = 12 + 18 - 1 = 29.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "logical_reasoning"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_001",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "Which of the following is not a fundamental principle of OOP?",
+    "options": [
+      "Inheritance",
+      "Polymorphism",
+      "Compilation",
+      "Encapsulation"
+    ],
+    "correct_answer": "Compilation",
+    "explanation": "The four fundamental OOP principles are Encapsulation, Inheritance, Polymorphism and Abstraction. Compilation is not an OOP principle.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_002",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "Which keyword is used to inherit a class in Java?",
+    "options": [
+      "implements",
+      "extends",
+      "inherits",
+      "super"
+    ],
+    "correct_answer": "extends",
+    "explanation": "The extends keyword is used when one class inherits properties and methods from another class.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_003",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "Which data structure follows the LIFO principle?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Array",
+      "Linked List"
+    ],
+    "correct_answer": "Stack",
+    "explanation": "Stack follows Last In First Out (LIFO), where the last inserted element is removed first.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_004",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "DBMS",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "What does DBMS stand for?",
+    "options": [
+      "Data Backup Management System",
+      "Database Management System",
+      "Digital Base Management System",
+      "Data Binary Management System"
+    ],
+    "correct_answer": "Database Management System",
+    "explanation": "DBMS stands for Database Management System, which is software used to store, manage and retrieve data.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_005",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "SQL",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "Which SQL command is used to retrieve data from a table?",
+    "options": [
+      "INSERT",
+      "UPDATE",
+      "SELECT",
+      "DELETE"
+    ],
+    "correct_answer": "SELECT",
+    "explanation": "The SELECT statement retrieves records from one or more database tables.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_006",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "Which of the following is an operating system?",
+    "options": [
+      "Oracle",
+      "Linux",
+      "Python",
+      "HTML"
+    ],
+    "correct_answer": "Linux",
+    "explanation": "Linux is an open-source operating system used in computers, servers and embedded devices.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_007",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Computer Networks",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "What does IP stand for in networking?",
+    "options": [
+      "Internet Protocol",
+      "Internal Process",
+      "Information Program",
+      "Internet Process"
+    ],
+    "correct_answer": "Internet Protocol",
+    "explanation": "Internet Protocol is responsible for addressing and routing packets across networks.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_008",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "Which symbol is commonly used for single-line comments in Java?",
+    "options": [
+      "#",
+      "//",
+      "/*",
+      "<!--"
+    ],
+    "correct_answer": "//",
+    "explanation": "Java uses // for single-line comments. The /* */ symbols are used for multiline comments.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_009",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "Which data type is used to store True or False values in Python?",
+    "options": [
+      "int",
+      "str",
+      "bool",
+      "float"
+    ],
+    "correct_answer": "bool",
+    "explanation": "The bool data type represents Boolean values, which are either True or False.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_010",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "easy",
+    "question_type": "mcq",
+    "question": "Which data structure follows the FIFO principle?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "correct_answer": "Queue",
+    "explanation": "Queue follows First In First Out (FIFO), where the first inserted element is removed first.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_011",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "What is the time complexity of binary search in a sorted array?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correct_answer": "O(log n)",
+    "explanation": "Binary search repeatedly divides the search space into half, resulting in logarithmic time complexity.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_012",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "Which OOP concept allows methods with the same name but different parameters?",
+    "options": [
+      "Method Overriding",
+      "Method Overloading",
+      "Encapsulation",
+      "Abstraction"
+    ],
+    "correct_answer": "Method Overloading",
+    "explanation": "Method overloading allows multiple methods in the same class to have the same name but different parameter lists.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_013",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "DBMS",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "Which normal form eliminates partial dependency in a relational database?",
+    "options": [
+      "1NF",
+      "2NF",
+      "3NF",
+      "BCNF"
+    ],
+    "correct_answer": "2NF",
+    "explanation": "Second Normal Form eliminates partial dependencies by ensuring that every non-key attribute depends on the entire candidate key.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_014",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "SQL",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "Which SQL clause is used to filter grouped records?",
+    "options": [
+      "WHERE",
+      "ORDER BY",
+      "HAVING",
+      "DISTINCT"
+    ],
+    "correct_answer": "HAVING",
+    "explanation": "The HAVING clause filters groups created by GROUP BY, often using aggregate functions.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_015",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "Which of the following is not a necessary condition for deadlock?",
+    "options": [
+      "Mutual Exclusion",
+      "Hold and Wait",
+      "Preemption",
+      "Circular Wait"
+    ],
+    "correct_answer": "Preemption",
+    "explanation": "Deadlock requires mutual exclusion, hold and wait, no preemption and circular wait. Preemption is not a necessary condition; no preemption is.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_016",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Computer Networks",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "Which protocol is primarily used for reliable data transmission?",
+    "options": [
+      "UDP",
+      "TCP",
+      "IP",
+      "ARP"
+    ],
+    "correct_answer": "TCP",
+    "explanation": "TCP provides reliable, connection-oriented communication using acknowledgements, sequencing and retransmission.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_017",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "What is the output of the following Java code? int x = 5; System.out.println(x++ + ++x);",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "correct_answer": "12",
+    "explanation": "The post-increment returns 5 and changes x to 6. The pre-increment changes x to 7 and returns 7. Therefore, 5 + 7 = 12.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_018",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "Which data structure is commonly used to implement recursion?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Graph",
+      "Hash Table"
+    ],
+    "correct_answer": "Stack",
+    "explanation": "Function calls are managed using a call stack, which stores return addresses, parameters and local variables.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_019",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "What is the output of print(type([])) in Python?",
+    "options": [
+      "<class 'tuple'>",
+      "<class 'list'>",
+      "<class 'dict'>",
+      "<class 'set'>"
+    ],
+    "correct_answer": "<class 'list'>",
+    "explanation": "Square brackets create a list in Python, so type([]) returns the list class.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_020",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "medium",
+    "question_type": "mcq",
+    "question": "What is the worst-case time complexity of searching for an element in an unsorted array?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "correct_answer": "O(n)",
+    "explanation": "In the worst case, every element must be checked before finding the target or determining that it is absent.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_021",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "What is the worst-case time complexity of searching for an element in a balanced Binary Search Tree?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "correct_answer": "O(log n)",
+    "explanation": "A balanced Binary Search Tree has a height of O(log n), so searching requires at most logarithmic time.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_022",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "Which page replacement algorithm replaces the page that has not been used for the longest time?",
+    "options": [
+      "FIFO",
+      "LRU",
+      "Optimal",
+      "Round Robin"
+    ],
+    "correct_answer": "LRU",
+    "explanation": "Least Recently Used (LRU) replaces the page that has remained unused for the longest period of time.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_023",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "DBMS",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "Which ACID property ensures that a transaction is completed entirely or not at all?",
+    "options": [
+      "Consistency",
+      "Isolation",
+      "Atomicity",
+      "Durability"
+    ],
+    "correct_answer": "Atomicity",
+    "explanation": "Atomicity ensures that all operations in a transaction succeed together or the entire transaction is rolled back.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_024",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Computer Networks",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "How many usable host addresses are available in an IPv4 subnet with a /26 prefix?",
+    "options": [
+      "30",
+      "62",
+      "64",
+      "126"
+    ],
+    "correct_answer": "62",
+    "explanation": "A /26 prefix leaves 6 host bits. Total addresses = 2^6 = 64. Subtract network and broadcast addresses to get 62 usable addresses.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_025",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "Which statement about the finally block in Java is correct?",
+    "options": [
+      "It executes only when an exception occurs",
+      "It never executes after a return statement",
+      "It generally executes whether an exception occurs or not",
+      "It executes only when catch is present"
+    ],
+    "correct_answer": "It generally executes whether an exception occurs or not",
+    "explanation": "The finally block generally executes after try and catch processing, including when a return statement is encountered. Certain abrupt termination situations can prevent it.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_026",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "Which algorithm is commonly used to find the shortest paths from a single source in a graph with non-negative edge weights?",
+    "options": [
+      "Kruskal's Algorithm",
+      "Dijkstra's Algorithm",
+      "Prim's Algorithm",
+      "DFS"
+    ],
+    "correct_answer": "Dijkstra's Algorithm",
+    "explanation": "Dijkstra's algorithm finds shortest paths from a source vertex when all edge weights are non-negative.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_027",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "SQL",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "Which SQL join returns all rows from both tables, matching records where possible and filling unmatched columns with NULL?",
+    "options": [
+      "INNER JOIN",
+      "LEFT JOIN",
+      "RIGHT JOIN",
+      "FULL OUTER JOIN"
+    ],
+    "correct_answer": "FULL OUTER JOIN",
+    "explanation": "FULL OUTER JOIN returns matched rows and unmatched rows from both tables, using NULL for missing values.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_028",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "What is the time complexity of merge sort in the worst case?",
+    "options": [
+      "O(n)",
+      "O(n log n)",
+      "O(n²)",
+      "O(log n)"
+    ],
+    "correct_answer": "O(n log n)",
+    "explanation": "Merge sort divides the array into halves recursively and merges them in linear time at each level, resulting in O(n log n).",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_029",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "What is the main purpose of a semaphore in an operating system?",
+    "options": [
+      "Memory allocation",
+      "Process synchronization",
+      "File compression",
+      "CPU instruction execution"
+    ],
+    "correct_answer": "Process synchronization",
+    "explanation": "A semaphore is a synchronization mechanism used to control access to shared resources and coordinate concurrent processes or threads.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_TECH_030",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "technical",
+    "section": "Programming",
+    "topic": "Technical Aptitude",
+    "subtopic": "Technical Aptitude",
+    "difficulty": "hard",
+    "question_type": "mcq",
+    "question": "Which principle of OOP hides implementation details and exposes only essential functionality?",
+    "options": [
+      "Inheritance",
+      "Polymorphism",
+      "Abstraction",
+      "Encapsulation"
+    ],
+    "correct_answer": "Abstraction",
+    "explanation": "Abstraction hides unnecessary implementation details and exposes only the essential features of an object.",
+    "time_limit": 60,
+    "marks": 1,
+    "tags": [
+      "technical_aptitude"
+    ],
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_CODE_001",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "coding",
+    "section": "programming",
+    "topic": "Arrays",
+    "subtopic": "Second Largest Distinct Value",
+    "difficulty": "easy",
+    "question_type": "coding",
+    "question": "Find the second-largest distinct value in an integer array. Print -1 if it does not exist.",
+    "input_format": "N followed by N integers.",
+    "output_format": "The second-largest distinct integer, or -1.",
+    "constraints": [
+      "2 <= N <= 100000"
+    ],
+    "sample_test_cases": [
+      {
+        "input": "5\n10 5 20 20 8",
+        "output": "10"
+      },
+      {
+        "input": "3\n4 4 4",
+        "output": "-1"
+      }
+    ],
+    "hidden_test_cases": [],
+    "supported_languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "time_limit": 1200,
+    "marks": 10,
+    "explanation": "Track the largest and second-largest distinct values in one pass.",
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_CODE_002",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "coding",
+    "section": "programming",
+    "topic": "Strings",
+    "subtopic": "Reverse Word Order",
+    "difficulty": "medium",
+    "question_type": "coding",
+    "question": "Reverse the order of words in a line while preserving each word's spelling.",
+    "input_format": "A line containing space-separated words.",
+    "output_format": "The words in reverse order, separated by one space.",
+    "constraints": [
+      "1 <= line length <= 100000"
+    ],
+    "sample_test_cases": [
+      {
+        "input": "aptitude builds skill",
+        "output": "skill builds aptitude"
+      },
+      {
+        "input": "hello",
+        "output": "hello"
+      }
+    ],
+    "hidden_test_cases": [],
+    "supported_languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "time_limit": 1200,
+    "marks": 10,
+    "explanation": "Split the line into words and join the reversed list.",
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_CODE_003",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "coding",
+    "section": "programming",
+    "topic": "Arrays",
+    "subtopic": "Rotate Right",
+    "difficulty": "hard",
+    "question_type": "coding",
+    "question": "Rotate an integer array right by K positions. K may be larger than the array length.",
+    "input_format": "N K followed by N integers.",
+    "output_format": "The rotated array on one line.",
+    "constraints": [
+      "1 <= N <= 100000",
+      "0 <= K <= 10^9"
+    ],
+    "sample_test_cases": [
+      {
+        "input": "5 2\n1 2 3 4 5",
+        "output": "4 5 1 2 3"
+      },
+      {
+        "input": "3 4\n7 8 9",
+        "output": "9 7 8"
+      }
+    ],
+    "hidden_test_cases": [],
+    "supported_languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "time_limit": 1200,
+    "marks": 10,
+    "explanation": "Reduce K modulo N, then use slicing or reverse segments.",
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_CODE_004",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "coding",
+    "section": "programming",
+    "topic": "Strings",
+    "subtopic": "Check Anagram",
+    "difficulty": "medium",
+    "question_type": "coding",
+    "question": "Determine whether two lowercase strings are anagrams of each other.",
+    "input_format": "Two lowercase strings, one per line.",
+    "output_format": "YES if they are anagrams; otherwise NO.",
+    "constraints": [
+      "1 <= each string length <= 100000"
+    ],
+    "sample_test_cases": [
+      {
+        "input": "listen\nsilent",
+        "output": "YES"
+      },
+      {
+        "input": "aptitude\nattitude",
+        "output": "NO"
+      }
+    ],
+    "hidden_test_cases": [],
+    "supported_languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "time_limit": 1200,
+    "marks": 10,
+    "explanation": "Compare character-frequency counts for both strings.",
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_CODE_005",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "coding",
+    "section": "programming",
+    "topic": "Mathematics",
+    "subtopic": "GCD and LCM",
+    "difficulty": "easy",
+    "question_type": "coding",
+    "question": "Given two positive integers, print their greatest common divisor and least common multiple.",
+    "input_format": "Two positive integers A and B.",
+    "output_format": "GCD and LCM separated by a space.",
+    "constraints": [
+      "1 <= A, B <= 10^12"
+    ],
+    "sample_test_cases": [
+      {
+        "input": "12 18",
+        "output": "6 36"
+      },
+      {
+        "input": "7 9",
+        "output": "1 63"
+      }
+    ],
+    "hidden_test_cases": [],
+    "supported_languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "time_limit": 1200,
+    "marks": 10,
+    "explanation": "Use Euclid's algorithm; LCM is A / GCD(A,B) * B.",
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_CODE_006",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "coding",
+    "section": "programming",
+    "topic": "Arrays",
+    "subtopic": "Missing Number",
+    "difficulty": "medium",
+    "question_type": "coding",
+    "question": "An array contains distinct integers from 1 through N with one value missing. Find it.",
+    "input_format": "N followed by N-1 distinct integers.",
+    "output_format": "The missing integer.",
+    "constraints": [
+      "2 <= N <= 1000000"
+    ],
+    "sample_test_cases": [
+      {
+        "input": "5\n1 2 4 5",
+        "output": "3"
+      },
+      {
+        "input": "4\n4 1 2",
+        "output": "3"
+      }
+    ],
+    "hidden_test_cases": [],
+    "supported_languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "time_limit": 1200,
+    "marks": 10,
+    "explanation": "Subtract the array sum from N*(N+1)/2.",
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_CODE_007",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "coding",
+    "section": "programming",
+    "topic": "Problem Solving",
+    "subtopic": "Maximum Subarray Sum",
+    "difficulty": "hard",
+    "question_type": "coding",
+    "question": "Find the largest sum of any non-empty contiguous subarray.",
+    "input_format": "N followed by N integers.",
+    "output_format": "The maximum contiguous subarray sum.",
+    "constraints": [
+      "1 <= N <= 200000"
+    ],
+    "sample_test_cases": [
+      {
+        "input": "5\n-2 1 -3 4 -1",
+        "output": "4"
+      },
+      {
+        "input": "3\n-5 -2 -8",
+        "output": "-2"
+      }
+    ],
+    "hidden_test_cases": [],
+    "supported_languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "time_limit": 1200,
+    "marks": 10,
+    "explanation": "Use Kadane's algorithm while keeping a non-empty running sum.",
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_CODE_008",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "coding",
+    "section": "programming",
+    "topic": "Strings",
+    "subtopic": "First Non-Repeating Character",
+    "difficulty": "medium",
+    "question_type": "coding",
+    "question": "Print the first character that appears exactly once, or # if none exists.",
+    "input_format": "A lowercase string.",
+    "output_format": "The first non-repeating character or #.",
+    "constraints": [
+      "1 <= string length <= 100000"
+    ],
+    "sample_test_cases": [
+      {
+        "input": "swiss",
+        "output": "w"
+      },
+      {
+        "input": "aabb",
+        "output": "#"
+      }
+    ],
+    "hidden_test_cases": [],
+    "supported_languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "time_limit": 1200,
+    "marks": 10,
+    "explanation": "Count characters, then scan the string from left to right.",
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_CODE_009",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "coding",
+    "section": "programming",
+    "topic": "Searching",
+    "subtopic": "Binary Search Position",
+    "difficulty": "hard",
+    "question_type": "coding",
+    "question": "Given a sorted array and target X, print its zero-based index or -1 if absent.",
+    "input_format": "N X followed by N sorted integers.",
+    "output_format": "The first zero-based index of X, or -1.",
+    "constraints": [
+      "1 <= N <= 200000"
+    ],
+    "sample_test_cases": [
+      {
+        "input": "5 7\n1 3 7 9 11",
+        "output": "2"
+      },
+      {
+        "input": "3 4\n1 2 3",
+        "output": "-1"
+      }
+    ],
+    "hidden_test_cases": [],
+    "supported_languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "time_limit": 1200,
+    "marks": 10,
+    "explanation": "Use lower-bound binary search to find the first matching position.",
+    "is_active": true
+  },
+  {
+    "id": "WIPRO_CODE_010",
+    "companies": [
+      "Wipro"
+    ],
+    "category": "coding",
+    "section": "programming",
+    "topic": "Mathematics",
+    "subtopic": "Integer Palindrome",
+    "difficulty": "medium",
+    "question_type": "coding",
+    "question": "Determine whether a non-negative integer reads the same forward and backward.",
+    "input_format": "A non-negative integer N.",
+    "output_format": "YES if N is a palindrome; otherwise NO.",
+    "constraints": [
+      "0 <= N <= 2^31-1"
+    ],
+    "sample_test_cases": [
+      {
+        "input": "1221",
+        "output": "YES"
+      },
+      {
+        "input": "120",
+        "output": "NO"
+      }
+    ],
+    "hidden_test_cases": [],
+    "supported_languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "time_limit": 1200,
+    "marks": 10,
+    "explanation": "Reverse the digits or compare the string with its reverse.",
+    "is_active": true
+  }
+]
